@@ -1,6 +1,6 @@
 {
- "updated": "Mon, Nov 30 · 1:43 PM",
- "updated_iso": "2026-11-30T13:43:38-06:00",
+ "updated": "Mon, Nov 30 · 2:43 PM",
+ "updated_iso": "2026-11-30T14:43:14-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -47,22 +47,6 @@
    "tag": "Today"
   },
   {
-   "load": "125575",
-   "broker": "pam",
-   "date": "2026-11-30",
-   "when": "Mon 11/30",
-   "from": "Le Sueur, MN",
-   "to": "Dothan, AL",
-   "equip": "Reefer 53'",
-   "freight": "Animal medcine/25-plts",
-   "weight": "10,230 lb",
-   "miles": 1244,
-   "rate": 4700,
-   "rpm": 3.78,
-   "notes": "1244 miles",
-   "tag": "Today"
-  },
-  {
    "load": "125519",
    "broker": "dana",
    "date": "2026-12-01",
@@ -95,38 +79,6 @@
    "tag": "Tarped"
   },
   {
-   "load": "125586",
-   "broker": "dana",
-   "date": "2026-12-01",
-   "when": "Tue 12/1",
-   "from": "North Bend, NE",
-   "to": "California, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Salt",
-   "weight": "Call for weight",
-   "miles": 300,
-   "rate": 1100,
-   "rpm": 3.67,
-   "notes": "300 miles",
-   "tag": "Flatbed"
-  },
-  {
-   "load": "125591",
-   "broker": "dana",
-   "date": "2026-12-01",
-   "when": "Tue 12/1",
-   "from": "Kansas City, MO",
-   "to": "Sarcoxie, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Lumber",
-   "weight": "51,470 lb",
-   "miles": 160,
-   "rate": null,
-   "rpm": null,
-   "notes": "160 miles",
-   "tag": "Flatbed"
-  },
-  {
    "load": "125592",
    "broker": "dana",
    "date": "2026-12-01",
@@ -153,9 +105,25 @@
    "freight": "Animal medcine/hazmat",
    "weight": "39,255 lb",
    "miles": 412,
-   "rate": null,
-   "rpm": null,
+   "rate": 1900,
+   "rpm": 4.61,
    "notes": "412 miles",
+   "tag": "Flatbed"
+  },
+  {
+   "load": "125575",
+   "broker": "pam",
+   "date": "2026-12-01",
+   "when": "Tue 12/1",
+   "from": "Le Sueur, MN",
+   "to": "Dothan, AL",
+   "equip": "Reefer 53'",
+   "freight": "Animal medcine/25-plts",
+   "weight": "10,230 lb",
+   "miles": 1244,
+   "rate": 4700,
+   "rpm": 3.78,
+   "notes": "1244 miles",
    "tag": "Flatbed"
   },
   {
@@ -185,8 +153,8 @@
    "freight": "Sheets",
    "weight": "45,000 lb",
    "miles": 265,
-   "rate": 101,
-   "rpm": 0.38,
+   "rate": 1000,
+   "rpm": 3.77,
    "notes": "265 miles · tarped",
    "tag": "Tarped"
   },
@@ -204,6 +172,22 @@
    "rate": 1800,
    "rpm": 4.08,
    "notes": "441 miles",
+   "tag": "Flatbed"
+  },
+  {
+   "load": "125591",
+   "broker": "dana",
+   "date": "2026-12-03",
+   "when": "Thu 12/3",
+   "from": "Kansas City, MO",
+   "to": "Sarcoxie, MO",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Lumber",
+   "weight": "51,470 lb",
+   "miles": 160,
+   "rate": null,
+   "rpm": null,
+   "notes": "160 miles",
    "tag": "Flatbed"
   },
   {
@@ -253,6 +237,22 @@
    "rpm": null,
    "notes": "588 miles · tarped",
    "tag": "Tarped"
+  },
+  {
+   "load": "125604",
+   "broker": "dana",
+   "date": "2026-12-04",
+   "when": "Fri 12/4",
+   "from": "Kansas City, MO",
+   "to": "Olathe, KS",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Frames",
+   "weight": "Call for weight",
+   "miles": 29,
+   "rate": 570,
+   "rpm": 19.66,
+   "notes": "29 miles · same-day delivery",
+   "tag": "Local"
   },
   {
    "load": "125546",
