@@ -1,6 +1,6 @@
 {
-  "updated": "Tue, Dec 1 · 2:43 PM",
-  "updated_iso": "2026-12-01T14:43:37-06:00",
+  "updated": "Tue, Dec 1 · 3:44 PM",
+  "updated_iso": "2026-12-01T15:44:09-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -191,6 +191,22 @@
       "tag": "Flatbed"
     },
     {
+      "load": "125621",
+      "broker": "dana",
+      "date": "2026-12-02",
+      "when": "Wed 12/2",
+      "from": "Pleasant Hill, MO",
+      "to": "Anita, IA",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Lumber",
+      "weight": "Call for weight",
+      "miles": 207,
+      "rate": 850,
+      "rpm": 4.11,
+      "notes": "207 miles",
+      "tag": "Flatbed"
+    },
+    {
       "load": "125637",
       "broker": "dana",
       "date": "2026-12-02",
@@ -237,6 +253,22 @@
       "rpm": null,
       "notes": "1244 miles",
       "tag": "Flatbed"
+    },
+    {
+      "load": "125661",
+      "broker": "cait",
+      "date": "2026-12-02",
+      "when": "Wed 12/2",
+      "from": "Gibraltar, MI",
+      "to": "Hastings, NE",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Coils",
+      "weight": "36,280 lb",
+      "miles": 881,
+      "rate": 2700,
+      "rpm": 3.06,
+      "notes": "881 miles · tarped",
+      "tag": "Tarped"
     },
     {
       "load": "125577",
@@ -287,22 +319,6 @@
       "tag": "Flatbed"
     },
     {
-      "load": "125644",
-      "broker": "dana",
-      "date": "2026-12-03",
-      "when": "Thu 12/3",
-      "from": "Blytheville, AR",
-      "to": "Kansas City, MO",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "45,000 lb",
-      "miles": 430,
-      "rate": 2100,
-      "rpm": 4.88,
-      "notes": "430 miles · tarped",
-      "tag": "Tarped"
-    },
-    {
       "load": "125646",
       "broker": "dana",
       "date": "2026-12-03",
@@ -316,6 +332,22 @@
       "rate": 2500,
       "rpm": 4.86,
       "notes": "514 miles · tarped",
+      "tag": "Tarped"
+    },
+    {
+      "load": "125662",
+      "broker": "cait",
+      "date": "2026-12-03",
+      "when": "Thu 12/3",
+      "from": "Gibraltar, MI",
+      "to": "Hastings, NE",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Coils",
+      "weight": "36,280 lb",
+      "miles": 881,
+      "rate": 2700,
+      "rpm": 3.06,
+      "notes": "881 miles · tarped",
       "tag": "Tarped"
     },
     {
@@ -367,70 +399,6 @@
       "tag": "Local"
     },
     {
-      "load": "125612",
-      "broker": "dana",
-      "date": "2026-12-04",
-      "when": "Fri 12/4",
-      "from": "Osceola, AR",
-      "to": "Muskogee, OK",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "45,640 lb",
-      "miles": 393,
-      "rate": 1850,
-      "rpm": 4.71,
-      "notes": "393 miles",
-      "tag": "Flatbed"
-    },
-    {
-      "load": "125613",
-      "broker": "dana",
-      "date": "2026-12-04",
-      "when": "Fri 12/4",
-      "from": "Osceola, AR",
-      "to": "Muskogee, OK",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "44,590 lb",
-      "miles": 440,
-      "rate": 2000,
-      "rpm": 4.55,
-      "notes": "440 miles",
-      "tag": "Flatbed"
-    },
-    {
-      "load": "125614",
-      "broker": "dana",
-      "date": "2026-12-04",
-      "when": "Fri 12/4",
-      "from": "Osceola, AR",
-      "to": "Muskogee, OK",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "45,550 lb",
-      "miles": 440,
-      "rate": 2000,
-      "rpm": 4.55,
-      "notes": "440 miles",
-      "tag": "Flatbed"
-    },
-    {
-      "load": "125615",
-      "broker": "dana",
-      "date": "2026-12-04",
-      "when": "Fri 12/4",
-      "from": "Osceola, AR",
-      "to": "Muskogee, OK",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "45,400 lb",
-      "miles": 440,
-      "rate": 2000,
-      "rpm": 4.55,
-      "notes": "440 miles",
-      "tag": "Flatbed"
-    },
-    {
       "load": "125616",
       "broker": "dana",
       "date": "2026-12-04",
@@ -441,8 +409,8 @@
       "freight": "(1) coil",
       "weight": "44,600 lb",
       "miles": 440,
-      "rate": 2000,
-      "rpm": 4.55,
+      "rate": 1900,
+      "rpm": 4.32,
       "notes": "440 miles",
       "tag": "Flatbed"
     },
@@ -457,8 +425,8 @@
       "freight": "(1) coil",
       "weight": "45,480 lb",
       "miles": 440,
-      "rate": 2000,
-      "rpm": 4.55,
+      "rate": 1900,
+      "rpm": 4.32,
       "notes": "440 miles",
       "tag": "Flatbed"
     },
@@ -553,8 +521,8 @@
       "freight": "(1) coil",
       "weight": "45,020 lb",
       "miles": 440,
-      "rate": 1850,
-      "rpm": 4.2,
+      "rate": 1900,
+      "rpm": 4.32,
       "notes": "440 miles",
       "tag": "Flatbed"
     },
@@ -569,8 +537,8 @@
       "freight": "(1) coil",
       "weight": "45,030 lb",
       "miles": 440,
-      "rate": 1850,
-      "rpm": 4.2,
+      "rate": 1900,
+      "rpm": 4.32,
       "notes": "440 miles",
       "tag": "Flatbed"
     },
