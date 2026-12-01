@@ -1,6 +1,6 @@
 {
-  "updated": "Tue, Dec 1 · 8:47 AM",
-  "updated_iso": "2026-12-01T08:47:59-06:00",
+  "updated": "Tue, Dec 1 · 9:44 AM",
+  "updated_iso": "2026-12-01T09:44:20-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -191,6 +191,22 @@
       "tag": "Today"
     },
     {
+      "load": "125630",
+      "broker": "dana",
+      "date": "2026-12-01",
+      "when": "Tue 12/1",
+      "from": "Osceola, AR",
+      "to": "La Porte, IN",
+      "equip": "Flatbed / stepdeck",
+      "freight": "(1) coil",
+      "weight": "32,165 lb",
+      "miles": 521,
+      "rate": 101,
+      "rpm": 0.19,
+      "notes": "521 miles · tarped",
+      "tag": "Today"
+    },
+    {
       "load": "125635",
       "broker": "dana",
       "date": "2026-12-01",
@@ -220,6 +236,22 @@
       "rate": 101,
       "rpm": 0.59,
       "notes": "170 miles · tarped",
+      "tag": "Today"
+    },
+    {
+      "load": "125639",
+      "broker": "dana",
+      "date": "2026-12-01",
+      "when": "Tue 12/1",
+      "from": "Hickman, AR",
+      "to": "Parsons, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Hot rolled sheet",
+      "weight": "46,128 lb",
+      "miles": 378,
+      "rate": 2000,
+      "rpm": 5.29,
+      "notes": "378 miles · tarped",
       "tag": "Today"
     },
     {
@@ -351,6 +383,70 @@
       "tag": "Tarped"
     },
     {
+      "load": "125640",
+      "broker": "dana",
+      "date": "2026-12-02",
+      "when": "Wed 12/2",
+      "from": "Kansas City, KS",
+      "to": "Blytheville, AR",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Steel beams",
+      "weight": "37,440 lb",
+      "miles": 437,
+      "rate": 1300,
+      "rpm": 2.97,
+      "notes": "437 miles · tarped",
+      "tag": "Tarped"
+    },
+    {
+      "load": "125641",
+      "broker": "dana",
+      "date": "2026-12-02",
+      "when": "Wed 12/2",
+      "from": "Kansas City, KS",
+      "to": "Blytheville, AR",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Steel beams",
+      "weight": "35,160 lb",
+      "miles": 437,
+      "rate": 1300,
+      "rpm": 2.97,
+      "notes": "437 miles · tarped",
+      "tag": "Tarped"
+    },
+    {
+      "load": "125642",
+      "broker": "dana",
+      "date": "2026-12-02",
+      "when": "Wed 12/2",
+      "from": "Kansas City, KS",
+      "to": "Blytheville, AR",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Steel beams",
+      "weight": "34,790 lb",
+      "miles": 557,
+      "rate": null,
+      "rpm": null,
+      "notes": "557 miles · tarped",
+      "tag": "Tarped"
+    },
+    {
+      "load": "125643",
+      "broker": "dana",
+      "date": "2026-12-02",
+      "when": "Wed 12/2",
+      "from": "Blytheville, AR",
+      "to": "Kansas City, MO",
+      "equip": "Flatbed / stepdeck",
+      "freight": "(1) coil",
+      "weight": "45,000 lb",
+      "miles": 430,
+      "rate": 2100,
+      "rpm": 4.88,
+      "notes": "430 miles · tarped",
+      "tag": "Tarped"
+    },
+    {
       "load": "125593",
       "broker": "pam",
       "date": "2026-12-02",
@@ -381,6 +477,22 @@
       "rpm": null,
       "notes": "160 miles",
       "tag": "Flatbed"
+    },
+    {
+      "load": "125644",
+      "broker": "dana",
+      "date": "2026-12-03",
+      "when": "Thu 12/3",
+      "from": "Blytheville, AR",
+      "to": "Kansas City, MO",
+      "equip": "Flatbed / stepdeck",
+      "freight": "(1) coil",
+      "weight": "45,000 lb",
+      "miles": 430,
+      "rate": 2100,
+      "rpm": 4.88,
+      "notes": "430 miles · tarped",
+      "tag": "Tarped"
     },
     {
       "load": "125542",
@@ -591,22 +703,6 @@
       "tag": "Tarped"
     },
     {
-      "load": "125628",
-      "broker": "dana",
-      "date": "2026-12-04",
-      "when": "Fri 12/4",
-      "from": "Osceola, AR",
-      "to": "Houston, TX",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "37,140 lb",
-      "miles": 611,
-      "rate": 2600,
-      "rpm": 4.26,
-      "notes": "611 miles · tarped",
-      "tag": "Tarped"
-    },
-    {
       "load": "125629",
       "broker": "dana",
       "date": "2026-12-04",
@@ -620,22 +716,6 @@
       "rate": 2350,
       "rpm": 4.71,
       "notes": "499 miles · tarped",
-      "tag": "Tarped"
-    },
-    {
-      "load": "125630",
-      "broker": "dana",
-      "date": "2026-12-04",
-      "when": "Fri 12/4",
-      "from": "Osceola, AR",
-      "to": "La Porte, IN",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "32,165 lb",
-      "miles": 521,
-      "rate": 101,
-      "rpm": 0.19,
-      "notes": "521 miles · tarped",
       "tag": "Tarped"
     },
     {
