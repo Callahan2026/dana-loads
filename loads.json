@@ -1,6 +1,6 @@
 {
-  "updated": "Tue, Dec 1 · 12:44 PM",
-  "updated_iso": "2026-12-01T12:44:18-06:00",
+  "updated": "Tue, Dec 1 · 1:43 PM",
+  "updated_iso": "2026-12-01T13:43:28-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -76,54 +76,6 @@
       "rate": 800,
       "rpm": 4.21,
       "notes": "190 miles",
-      "tag": "Today"
-    },
-    {
-      "load": "125607",
-      "broker": "dana",
-      "date": "2026-12-01",
-      "when": "Tue 12/1",
-      "from": "Pleasant Hill, MO",
-      "to": "Kansas City, MO",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Lumber",
-      "weight": "Call for weight",
-      "miles": 40,
-      "rate": 350,
-      "rpm": 8.75,
-      "notes": "40 miles · same-day delivery",
-      "tag": "Today"
-    },
-    {
-      "load": "125608",
-      "broker": "dana",
-      "date": "2026-12-01",
-      "when": "Tue 12/1",
-      "from": "Pleasant Hill, MO",
-      "to": "Garnett, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Lumber",
-      "weight": "Call for weight",
-      "miles": 120,
-      "rate": 550,
-      "rpm": 4.58,
-      "notes": "120 miles",
-      "tag": "Today"
-    },
-    {
-      "load": "125609",
-      "broker": "dana",
-      "date": "2026-12-01",
-      "when": "Tue 12/1",
-      "from": "Pleasant Hill, MO",
-      "to": "Kansas City, MO",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Lumber",
-      "weight": "Call for weight",
-      "miles": 37,
-      "rate": 350,
-      "rpm": 9.46,
-      "notes": "37 miles · same-day delivery",
       "tag": "Today"
     },
     {
@@ -207,22 +159,6 @@
       "tag": "Today"
     },
     {
-      "load": "125575",
-      "broker": "pam",
-      "date": "2026-12-01",
-      "when": "Tue 12/1",
-      "from": "Le Sueur, MN",
-      "to": "Dothan, AL",
-      "equip": "Van 53'",
-      "freight": "Animal medcine/25-plts",
-      "weight": "10,230 lb",
-      "miles": 1244,
-      "rate": null,
-      "rpm": null,
-      "notes": "1244 miles",
-      "tag": "Today"
-    },
-    {
       "load": "125517",
       "broker": "cait",
       "date": "2026-12-01",
@@ -255,6 +191,22 @@
       "tag": "Tarped"
     },
     {
+      "load": "125608",
+      "broker": "dana",
+      "date": "2026-12-02",
+      "when": "Wed 12/2",
+      "from": "Pleasant Hill, MO",
+      "to": "Garnett, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Lumber",
+      "weight": "Call for weight",
+      "miles": 80,
+      "rate": 500,
+      "rpm": 6.25,
+      "notes": "80 miles",
+      "tag": "Flatbed"
+    },
+    {
       "load": "125637",
       "broker": "dana",
       "date": "2026-12-02",
@@ -265,8 +217,8 @@
       "freight": "(1) coil",
       "weight": "28,609 lb",
       "miles": 502,
-      "rate": 101,
-      "rpm": 0.2,
+      "rate": 2100,
+      "rpm": 4.18,
       "notes": "502 miles · tarped",
       "tag": "Tarped"
     },
@@ -303,36 +255,20 @@
       "tag": "Tarped"
     },
     {
-      "load": "125648",
-      "broker": "dana",
+      "load": "125575",
+      "broker": "pam",
       "date": "2026-12-02",
       "when": "Wed 12/2",
-      "from": "Blytheville, AR",
-      "to": "Fredonia, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "35' beams",
-      "weight": "37,800 lb",
-      "miles": 410,
+      "from": "Le Sueur, MN",
+      "to": "Dothan, AL",
+      "equip": "Van 53'",
+      "freight": "Animal medcine/25-plts",
+      "weight": "10,230 lb",
+      "miles": 1244,
       "rate": null,
       "rpm": null,
-      "notes": "410 miles · tarped",
-      "tag": "Tarped"
-    },
-    {
-      "load": "125649",
-      "broker": "dana",
-      "date": "2026-12-02",
-      "when": "Wed 12/2",
-      "from": "Blytheville, AR",
-      "to": "Fredonia, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "35' beams",
-      "weight": "37,800 lb",
-      "miles": 410,
-      "rate": null,
-      "rpm": null,
-      "notes": "410 miles · tarped",
-      "tag": "Tarped"
+      "notes": "1244 miles",
+      "tag": "Flatbed"
     },
     {
       "load": "125577",
