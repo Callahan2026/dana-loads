@@ -1,6 +1,6 @@
 {
-  "updated": "Tue, Dec 1 · 9:44 AM",
-  "updated_iso": "2026-12-01T09:44:20-06:00",
+  "updated": "Tue, Dec 1 · 10:43 AM",
+  "updated_iso": "2026-12-01T10:43:38-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -191,22 +191,6 @@
       "tag": "Today"
     },
     {
-      "load": "125630",
-      "broker": "dana",
-      "date": "2026-12-01",
-      "when": "Tue 12/1",
-      "from": "Osceola, AR",
-      "to": "La Porte, IN",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "32,165 lb",
-      "miles": 521,
-      "rate": 101,
-      "rpm": 0.19,
-      "notes": "521 miles · tarped",
-      "tag": "Today"
-    },
-    {
       "load": "125635",
       "broker": "dana",
       "date": "2026-12-01",
@@ -239,38 +223,6 @@
       "tag": "Today"
     },
     {
-      "load": "125639",
-      "broker": "dana",
-      "date": "2026-12-01",
-      "when": "Tue 12/1",
-      "from": "Hickman, AR",
-      "to": "Parsons, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Hot rolled sheet",
-      "weight": "46,128 lb",
-      "miles": 378,
-      "rate": 2000,
-      "rpm": 5.29,
-      "notes": "378 miles · tarped",
-      "tag": "Today"
-    },
-    {
-      "load": "125574",
-      "broker": "pam",
-      "date": "2026-12-01",
-      "when": "Tue 12/1",
-      "from": "Le Sueur, MN",
-      "to": "Liberty, MO",
-      "equip": "Reefer 53'",
-      "freight": "Animal medcine/hazmat",
-      "weight": "39,255 lb",
-      "miles": 412,
-      "rate": 1900,
-      "rpm": 4.61,
-      "notes": "412 miles",
-      "tag": "Today"
-    },
-    {
       "load": "125575",
       "broker": "pam",
       "date": "2026-12-01",
@@ -281,8 +233,8 @@
       "freight": "Animal medcine/25-plts",
       "weight": "10,230 lb",
       "miles": 1244,
-      "rate": 4700,
-      "rpm": 3.78,
+      "rate": null,
+      "rpm": null,
       "notes": "1244 miles",
       "tag": "Today"
     },
@@ -316,22 +268,6 @@
       "rate": 4000,
       "rpm": 4.23,
       "notes": "945 miles · tarped",
-      "tag": "Tarped"
-    },
-    {
-      "load": "125577",
-      "broker": "dana",
-      "date": "2026-12-02",
-      "when": "Wed 12/2",
-      "from": "Blytheville, AR",
-      "to": "Decatur, AL",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Sheets",
-      "weight": "45,000 lb",
-      "miles": 265,
-      "rate": 1000,
-      "rpm": 3.77,
-      "notes": "265 miles · tarped",
       "tag": "Tarped"
     },
     {
@@ -447,20 +383,20 @@
       "tag": "Tarped"
     },
     {
-      "load": "125593",
-      "broker": "pam",
-      "date": "2026-12-02",
-      "when": "Wed 12/2",
-      "from": "Cabot, AR",
-      "to": "Devers, TX",
-      "equip": "Hot shot",
-      "freight": "Building materials",
-      "weight": "2,000 lb",
-      "miles": 441,
-      "rate": 1800,
-      "rpm": 4.08,
-      "notes": "441 miles",
-      "tag": "Flatbed"
+      "load": "125577",
+      "broker": "dana",
+      "date": "2026-12-03",
+      "when": "Thu 12/3",
+      "from": "Blytheville, AR",
+      "to": "Decatur, AL",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Sheets",
+      "weight": "45,000 lb",
+      "miles": 265,
+      "rate": 1000,
+      "rpm": 3.77,
+      "notes": "265 miles · tarped",
+      "tag": "Tarped"
     },
     {
       "load": "125591",
@@ -492,6 +428,22 @@
       "rate": 2100,
       "rpm": 4.88,
       "notes": "430 miles · tarped",
+      "tag": "Tarped"
+    },
+    {
+      "load": "125646",
+      "broker": "dana",
+      "date": "2026-12-03",
+      "when": "Thu 12/3",
+      "from": "Blytheville, AR",
+      "to": "Wichita, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Sheets",
+      "weight": "45,000 lb",
+      "miles": 514,
+      "rate": 2500,
+      "rpm": 4.86,
+      "notes": "514 miles · tarped",
       "tag": "Tarped"
     },
     {
@@ -703,22 +655,6 @@
       "tag": "Tarped"
     },
     {
-      "load": "125629",
-      "broker": "dana",
-      "date": "2026-12-04",
-      "when": "Fri 12/4",
-      "from": "Osceola, AR",
-      "to": "Franklin Park, IL",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "38,959 lb",
-      "miles": 499,
-      "rate": 2350,
-      "rpm": 4.71,
-      "notes": "499 miles · tarped",
-      "tag": "Tarped"
-    },
-    {
       "load": "125633",
       "broker": "dana",
       "date": "2026-12-04",
@@ -748,6 +684,22 @@
       "rate": null,
       "rpm": null,
       "notes": "368 miles",
+      "tag": "Flatbed"
+    },
+    {
+      "load": "125574",
+      "broker": "pam",
+      "date": "2026-12-04",
+      "when": "Fri 12/4",
+      "from": "Le Sueur, MN",
+      "to": "Liberty, MO",
+      "equip": "Reefer 53'",
+      "freight": "Animal medcine",
+      "weight": "32,000 lb",
+      "miles": 412,
+      "rate": null,
+      "rpm": null,
+      "notes": "412 miles",
       "tag": "Flatbed"
     },
     {
