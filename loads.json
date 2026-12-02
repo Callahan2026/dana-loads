@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 2 · 2:43 PM",
- "updated_iso": "2026-12-02T14:43:37-06:00",
+ "updated": "Wed, Dec 2 · 3:43 PM",
+ "updated_iso": "2026-12-02T15:43:44-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -102,7 +102,7 @@
    "from": "Kansas City, KS",
    "to": "Minco, OK",
    "equip": "Flatbed 48'",
-   "freight": "40' beams",
+   "freight": "Steel beams 60ft",
    "weight": "46,800 lb",
    "miles": 0,
    "rate": 1200,
@@ -133,7 +133,7 @@
    "when": "Wed 12/2",
    "from": "St Louis, MO",
    "to": "Eustis, FL",
-   "equip": "Hot shot",
+   "equip": "Hot Shot",
    "freight": "Palletized stone",
    "weight": "18,567 lb",
    "miles": 974,
@@ -252,22 +252,6 @@
    "rate": 550,
    "rpm": 4.23,
    "notes": "130 miles",
-   "tag": "Flatbed"
-  },
-  {
-   "load": "125671",
-   "broker": "dana",
-   "date": "2026-12-03",
-   "when": "Thu 12/3",
-   "from": "Kansas City, KS",
-   "to": "Farmington, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Railroad ties",
-   "weight": "Call for weight",
-   "miles": 304,
-   "rate": 800,
-   "rpm": 2.63,
-   "notes": "304 miles",
    "tag": "Flatbed"
   },
   {
