@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 2 · 1:43 PM",
- "updated_iso": "2026-12-02T13:43:00-06:00",
+ "updated": "Wed, Dec 2 · 2:43 PM",
+ "updated_iso": "2026-12-02T14:43:37-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -159,22 +159,6 @@
    "tag": "Today"
   },
   {
-   "load": "125577",
-   "broker": "dana",
-   "date": "2026-12-03",
-   "when": "Thu 12/3",
-   "from": "Shawnee, KS",
-   "to": "Ozark, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Bricks/blocks - 15 plts",
-   "weight": "43,671 lb",
-   "miles": 190,
-   "rate": 800,
-   "rpm": 4.21,
-   "notes": "190 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
    "load": "125591",
    "broker": "dana",
    "date": "2026-12-03",
@@ -189,6 +173,38 @@
    "rpm": null,
    "notes": "160 miles",
    "tag": "Flatbed"
+  },
+  {
+   "load": "125633",
+   "broker": "dana",
+   "date": "2026-12-03",
+   "when": "Thu 12/3",
+   "from": "Osceola, AR",
+   "to": "Catoosa, OK",
+   "equip": "Flatbed / stepdeck",
+   "freight": "(1) coil",
+   "weight": "47,110 lb",
+   "miles": 434,
+   "rate": 2000,
+   "rpm": 4.61,
+   "notes": "434 miles",
+   "tag": "Flatbed"
+  },
+  {
+   "load": "125637",
+   "broker": "dana",
+   "date": "2026-12-03",
+   "when": "Thu 12/3",
+   "from": "Osceola, AR",
+   "to": "Butler, IN",
+   "equip": "Flatbed / stepdeck",
+   "freight": "(1) coil",
+   "weight": "28,609 lb",
+   "miles": 502,
+   "rate": 2100,
+   "rpm": 4.18,
+   "notes": "502 miles · tarped",
+   "tag": "Tarped"
   },
   {
    "load": "125663",
@@ -303,22 +319,6 @@
    "tag": "Tarped"
   },
   {
-   "load": "125506",
-   "broker": "dana",
-   "date": "2026-12-04",
-   "when": "Fri 12/4",
-   "from": "Portage, IN",
-   "to": "Topeka, KS",
-   "equip": "Flatbed",
-   "freight": "Sheets",
-   "weight": "45,000 lb",
-   "miles": 588,
-   "rate": null,
-   "rpm": null,
-   "notes": "588 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
    "load": "125516",
    "broker": "dana",
    "date": "2026-12-04",
@@ -399,36 +399,20 @@
    "tag": "Tarped"
   },
   {
-   "load": "125633",
-   "broker": "dana",
-   "date": "2026-12-04",
-   "when": "Fri 12/4",
-   "from": "Osceola, AR",
-   "to": "Jeffersonville, IN",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "35,390 lb",
-   "miles": 368,
-   "rate": 1500,
-   "rpm": 4.08,
-   "notes": "368 miles",
-   "tag": "Flatbed"
-  },
-  {
    "load": "125634",
    "broker": "dana",
    "date": "2026-12-04",
    "when": "Fri 12/4",
    "from": "Osceola, AR",
-   "to": "Jeffersonville, IN",
+   "to": "Houston, TX",
    "equip": "Flatbed / stepdeck",
    "freight": "(1) coil",
-   "weight": "35,720 lb",
-   "miles": 368,
-   "rate": null,
-   "rpm": null,
-   "notes": "368 miles",
-   "tag": "Flatbed"
+   "weight": "38,217 lb",
+   "miles": 611,
+   "rate": 2500,
+   "rpm": 4.09,
+   "notes": "611 miles · tarped",
+   "tag": "Tarped"
   },
   {
    "load": "125655",
@@ -476,6 +460,22 @@
    "rate": 2600,
    "rpm": 4.26,
    "notes": "611 miles · tarped",
+   "tag": "Tarped"
+  },
+  {
+   "load": "125674",
+   "broker": "dana",
+   "date": "2026-12-04",
+   "when": "Fri 12/4",
+   "from": "Osceola, AR",
+   "to": "Troy, TX",
+   "equip": "Flatbed / stepdeck",
+   "freight": "(2) coils",
+   "weight": "44,262 lb",
+   "miles": 601,
+   "rate": 2500,
+   "rpm": 4.16,
+   "notes": "601 miles · tarped",
    "tag": "Tarped"
   },
   {
