@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 2 · 9:44 AM",
- "updated_iso": "2026-12-02T09:44:25-06:00",
+ "updated": "Wed, Dec 2 · 10:43 AM",
+ "updated_iso": "2026-12-02T10:43:54-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -95,38 +95,6 @@
    "tag": "Today"
   },
   {
-   "load": "125577",
-   "broker": "dana",
-   "date": "2026-12-02",
-   "when": "Wed 12/2",
-   "from": "Shawnee, KS",
-   "to": "Ozark, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Bricks/blocks - 15 plts",
-   "weight": "43,671 lb",
-   "miles": 190,
-   "rate": 1000,
-   "rpm": 5.26,
-   "notes": "190 miles · tarped",
-   "tag": "Today"
-  },
-  {
-   "load": "125606",
-   "broker": "dana",
-   "date": "2026-12-02",
-   "when": "Wed 12/2",
-   "from": "North Bend, NE",
-   "to": "Ankeny, IA",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Salt",
-   "weight": "Call for weight",
-   "miles": 190,
-   "rate": 800,
-   "rpm": 4.21,
-   "notes": "190 miles",
-   "tag": "Today"
-  },
-  {
    "load": "125610",
    "broker": "dana",
    "date": "2026-12-02",
@@ -207,22 +175,6 @@
    "tag": "Today"
   },
   {
-   "load": "125647",
-   "broker": "pam",
-   "date": "2026-12-02",
-   "when": "Wed 12/2",
-   "from": "Olathe, KS",
-   "to": "Mendota, IL",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Plastice stick pipe/2-sm plts",
-   "weight": "400 lb",
-   "miles": 460,
-   "rate": 1200,
-   "rpm": 2.61,
-   "notes": "460 miles",
-   "tag": "Today"
-  },
-  {
    "load": "125662",
    "broker": "cait",
    "date": "2026-12-03",
@@ -255,20 +207,20 @@
    "tag": "Flatbed"
   },
   {
-   "load": "125605",
+   "load": "125659",
    "broker": "dana",
    "date": "2026-12-03",
    "when": "Thu 12/3",
-   "from": "North Bend, NE",
-   "to": "Olathe, KS",
+   "from": "Osceola, AR",
+   "to": "Katy, TX",
    "equip": "Flatbed / stepdeck",
-   "freight": "Salt",
-   "weight": "Call for weight",
-   "miles": 225,
-   "rate": 850,
-   "rpm": 3.78,
-   "notes": "225 miles",
-   "tag": "Flatbed"
+   "freight": "(1) coil",
+   "weight": "39,652 lb",
+   "miles": 611,
+   "rate": 2550,
+   "rpm": 4.17,
+   "notes": "611 miles · tarped",
+   "tag": "Tarped"
   },
   {
    "load": "125506",
@@ -332,22 +284,6 @@
    "rate": 1900,
    "rpm": 4.32,
    "notes": "440 miles",
-   "tag": "Flatbed"
-  },
-  {
-   "load": "125624",
-   "broker": "dana",
-   "date": "2026-12-04",
-   "when": "Fri 12/4",
-   "from": "Osceola, AR",
-   "to": "Catoosa, OK",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "48,040 lb",
-   "miles": 434,
-   "rate": 2000,
-   "rpm": 4.61,
-   "notes": "434 miles",
    "tag": "Flatbed"
   },
   {
