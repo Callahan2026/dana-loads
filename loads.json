@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 2 · 10:43 AM",
- "updated_iso": "2026-12-02T10:43:54-06:00",
+ "updated": "Wed, Dec 2 · 11:43 AM",
+ "updated_iso": "2026-12-02T11:43:41-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -92,6 +92,22 @@
    "rate": 2100,
    "rpm": 2.64,
    "notes": "794 miles · tarped",
+   "tag": "Today"
+  },
+  {
+   "load": "125606",
+   "broker": "dana",
+   "date": "2026-12-02",
+   "when": "Wed 12/2",
+   "from": "North Bend, NE",
+   "to": "Ankeny, IA",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Salt",
+   "weight": "Call for weight",
+   "miles": 190,
+   "rate": 800,
+   "rpm": 4.21,
+   "notes": "190 miles",
    "tag": "Today"
   },
   {
@@ -205,22 +221,6 @@
    "rpm": null,
    "notes": "160 miles",
    "tag": "Flatbed"
-  },
-  {
-   "load": "125659",
-   "broker": "dana",
-   "date": "2026-12-03",
-   "when": "Thu 12/3",
-   "from": "Osceola, AR",
-   "to": "Katy, TX",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "39,652 lb",
-   "miles": 611,
-   "rate": 2550,
-   "rpm": 4.17,
-   "notes": "611 miles · tarped",
-   "tag": "Tarped"
   },
   {
    "load": "125506",
