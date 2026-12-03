@@ -1,6 +1,6 @@
 {
- "updated": "Thu, Dec 3 · 11:43 AM",
- "updated_iso": "2026-12-03T11:43:58-06:00",
+ "updated": "Thu, Dec 3 · 12:43 PM",
+ "updated_iso": "2026-12-03T12:43:13-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -143,22 +143,6 @@
    "tag": "Today"
   },
   {
-   "load": "125670",
-   "broker": "dana",
-   "date": "2026-12-03",
-   "when": "Thu 12/3",
-   "from": "Kansas City, KS",
-   "to": "Versailles, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Railroad ties",
-   "weight": "Call for weight",
-   "miles": 130,
-   "rate": 550,
-   "rpm": 4.23,
-   "notes": "130 miles",
-   "tag": "Today"
-  },
-  {
    "load": "125661",
    "broker": "cait",
    "date": "2026-12-03",
@@ -207,22 +191,6 @@
    "tag": "Flatbed"
   },
   {
-   "load": "125617",
-   "broker": "dana",
-   "date": "2026-12-04",
-   "when": "Fri 12/4",
-   "from": "Osceola, AR",
-   "to": "Muskogee, OK",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "45,480 lb",
-   "miles": 440,
-   "rate": 1900,
-   "rpm": 4.32,
-   "notes": "440 miles",
-   "tag": "Flatbed"
-  },
-  {
    "load": "125626",
    "broker": "dana",
    "date": "2026-12-04",
@@ -255,36 +223,20 @@
    "tag": "Tarped"
   },
   {
-   "load": "125655",
+   "load": "125659",
    "broker": "dana",
    "date": "2026-12-04",
    "when": "Fri 12/4",
    "from": "Osceola, AR",
-   "to": "Muskogee, OK",
+   "to": "Katy, TX",
    "equip": "Flatbed / stepdeck",
    "freight": "(1) coil",
-   "weight": "45,020 lb",
-   "miles": 440,
-   "rate": 1900,
-   "rpm": 4.32,
-   "notes": "440 miles",
-   "tag": "Flatbed"
-  },
-  {
-   "load": "125656",
-   "broker": "dana",
-   "date": "2026-12-04",
-   "when": "Fri 12/4",
-   "from": "Osceola, AR",
-   "to": "Muskogee, OK",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "45,030 lb",
-   "miles": 440,
-   "rate": 1900,
-   "rpm": 4.32,
-   "notes": "440 miles",
-   "tag": "Flatbed"
+   "weight": "39,652 lb",
+   "miles": 611,
+   "rate": 2600,
+   "rpm": 4.26,
+   "notes": "611 miles · tarped",
+   "tag": "Tarped"
   },
   {
    "load": "125674",
@@ -301,22 +253,6 @@
    "rpm": 4.16,
    "notes": "601 miles · tarped",
    "tag": "Tarped"
-  },
-  {
-   "load": "125676",
-   "broker": "dana",
-   "date": "2026-12-04",
-   "when": "Fri 12/4",
-   "from": "Osceola, AR",
-   "to": "Portage, IN",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil - superior steel (brs storage)",
-   "weight": "45,790 lb",
-   "miles": 492,
-   "rate": 2100,
-   "rpm": 4.27,
-   "notes": "492 miles",
-   "tag": "Flatbed"
   },
   {
    "load": "125677",
