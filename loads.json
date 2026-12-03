@@ -1,6 +1,6 @@
 {
- "updated": "Thu, Dec 3 · 9:43 AM",
- "updated_iso": "2026-12-03T09:43:49-06:00",
+ "updated": "Thu, Dec 3 · 10:43 AM",
+ "updated_iso": "2026-12-03T10:43:29-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -175,6 +175,22 @@
    "tag": "Today"
   },
   {
+   "load": "125682",
+   "broker": "dana",
+   "date": "2026-12-03",
+   "when": "Thu 12/3",
+   "from": "Riverside, MO",
+   "to": "TBD",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Call for details",
+   "weight": "Call for weight",
+   "miles": 0,
+   "rate": null,
+   "rpm": null,
+   "notes": "0 miles",
+   "tag": "Today"
+  },
+  {
    "load": "125661",
    "broker": "cait",
    "date": "2026-12-03",
@@ -221,22 +237,6 @@
    "rpm": null,
    "notes": "341 miles",
    "tag": "Flatbed"
-  },
-  {
-   "load": "125572",
-   "broker": "dana",
-   "date": "2026-12-04",
-   "when": "Fri 12/4",
-   "from": "Osceola, AR",
-   "to": "Warrenton, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Slit skidded coils",
-   "weight": "45,000 lb",
-   "miles": 277,
-   "rate": 1400,
-   "rpm": 5.05,
-   "notes": "277 miles · tarped",
-   "tag": "Tarped"
   },
   {
    "load": "125617",
