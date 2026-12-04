@@ -1,6 +1,6 @@
 {
-  "updated": "Fri, Dec 4 · 2:42 PM",
-  "updated_iso": "2026-12-04T14:42:55-06:00",
+  "updated": "Fri, Dec 4 · 3:43 PM",
+  "updated_iso": "2026-12-04T15:43:02-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -60,22 +60,6 @@
       "rate": 2700,
       "rpm": 3.06,
       "notes": "881 miles · tarped",
-      "tag": "Today"
-    },
-    {
-      "load": "125703",
-      "broker": "cait",
-      "date": "2026-12-04",
-      "when": "Fri 12/4",
-      "from": "Norman, OK",
-      "to": "West Memphis, AR",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Wire",
-      "weight": "Call for weight",
-      "miles": 467,
-      "rate": 1100,
-      "rpm": 2.36,
-      "notes": "467 miles",
       "tag": "Today"
     },
     {
@@ -159,6 +143,22 @@
       "tag": "Today"
     },
     {
+      "load": "125703",
+      "broker": "dana",
+      "date": "2026-12-04",
+      "when": "Fri 12/4",
+      "from": "Norman, OK",
+      "to": "West Memphis, AR",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Wire",
+      "weight": "Call for weight",
+      "miles": 467,
+      "rate": 1100,
+      "rpm": 2.36,
+      "notes": "467 miles",
+      "tag": "Today"
+    },
+    {
       "load": "125680",
       "broker": "dana",
       "date": "2026-12-07",
@@ -205,6 +205,22 @@
       "rpm": 4.26,
       "notes": "611 miles · tarped",
       "tag": "Tarped"
+    },
+    {
+      "load": "125704",
+      "broker": "dana",
+      "date": "2026-12-07",
+      "when": "Mon 12/7",
+      "from": "Sugarcreek, OH",
+      "to": "Kansas City, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Bricks",
+      "weight": "Call for weight",
+      "miles": 760,
+      "rate": 2700,
+      "rpm": 3.55,
+      "notes": "760 miles",
+      "tag": "Flatbed"
     },
     {
       "load": "125696",
