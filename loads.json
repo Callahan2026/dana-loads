@@ -1,6 +1,6 @@
 {
-  "updated": "Fri, Dec 4 · 11:42 AM",
-  "updated_iso": "2026-12-04T11:42:58-06:00",
+  "updated": "Fri, Dec 4 · 12:43 PM",
+  "updated_iso": "2026-12-04T12:43:09-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -143,6 +143,22 @@
       "tag": "Today"
     },
     {
+      "load": "125702",
+      "broker": "dana",
+      "date": "2026-12-04",
+      "when": "Fri 12/4",
+      "from": "Osceola, AR",
+      "to": "Terrell, TX",
+      "equip": "Flatbed / stepdeck",
+      "freight": "2 coils",
+      "weight": "36,972 lb",
+      "miles": 470,
+      "rate": 2100,
+      "rpm": 4.47,
+      "notes": "470 miles · tarped",
+      "tag": "Today"
+    },
+    {
       "load": "125652",
       "broker": "dana",
       "date": "2026-12-07",
@@ -205,38 +221,6 @@
       "rpm": 4.26,
       "notes": "611 miles · tarped",
       "tag": "Tarped"
-    },
-    {
-      "load": "125700",
-      "broker": "dana",
-      "date": "2026-12-07",
-      "when": "Mon 12/7",
-      "from": "Osceola, AR",
-      "to": "Parsons, KS",
-      "equip": "Flatbed",
-      "freight": "Steel sheets",
-      "weight": "45,000 lb",
-      "miles": 403,
-      "rate": 1800,
-      "rpm": 4.47,
-      "notes": "403 miles · tarped",
-      "tag": "Tarped"
-    },
-    {
-      "load": "125701",
-      "broker": "dana",
-      "date": "2026-12-07",
-      "when": "Mon 12/7",
-      "from": "Shakopee, MN",
-      "to": "West Des Moines, IA",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Bricks",
-      "weight": "Call for weight",
-      "miles": 249,
-      "rate": 800,
-      "rpm": 3.21,
-      "notes": "249 miles",
-      "tag": "Flatbed"
     },
     {
       "load": "125696",
