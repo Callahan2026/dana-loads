@@ -1,6 +1,6 @@
 {
-  "updated": "Mon, Dec 7 · 2:44 PM",
-  "updated_iso": "2026-12-07T14:44:26-06:00",
+  "updated": "Mon, Dec 7 · 3:43 PM",
+  "updated_iso": "2026-12-07T15:43:17-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -255,22 +255,6 @@
       "tag": "Flatbed"
     },
     {
-      "load": "125736",
-      "broker": "dana",
-      "date": "2026-12-08",
-      "when": "Tue 12/8",
-      "from": "North Bend, NE",
-      "to": "Wichita, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Salt",
-      "weight": "Call for weight",
-      "miles": 310,
-      "rate": 1100,
-      "rpm": 3.55,
-      "notes": "310 miles",
-      "tag": "Flatbed"
-    },
-    {
       "load": "125737",
       "broker": "dana",
       "date": "2026-12-08",
@@ -287,6 +271,22 @@
       "tag": "Flatbed"
     },
     {
+      "load": "125745",
+      "broker": "dana",
+      "date": "2026-12-08",
+      "when": "Tue 12/8",
+      "from": "Kansas City, KS",
+      "to": "Cassville, MO",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Steel beams 60' od",
+      "weight": "40,498 lb",
+      "miles": 0,
+      "rate": null,
+      "rpm": null,
+      "notes": "tarped",
+      "tag": "Tarped"
+    },
+    {
       "load": "125739",
       "broker": "pam",
       "date": "2026-12-08",
@@ -300,22 +300,6 @@
       "rate": 2200,
       "rpm": 3.58,
       "notes": "615 miles",
-      "tag": "Flatbed"
-    },
-    {
-      "load": "125740",
-      "broker": "pam",
-      "date": "2026-12-08",
-      "when": "Tue 12/8",
-      "from": "St Joseph, MO",
-      "to": "Jackson, NJ",
-      "equip": "Reefer 53'",
-      "freight": "1-plt of animal medcine",
-      "weight": "300 lb",
-      "miles": 1196,
-      "rate": 4700,
-      "rpm": 3.93,
-      "notes": "1196 miles",
       "tag": "Flatbed"
     },
     {
