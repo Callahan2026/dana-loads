@@ -1,6 +1,6 @@
 {
- "updated": "Tue, Dec 8 · 9:43 AM",
- "updated_iso": "2026-12-08T09:43:03-06:00",
+ "updated": "Tue, Dec 8 · 10:43 AM",
+ "updated_iso": "2026-12-08T10:43:20-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -143,22 +143,6 @@
    "tag": "Today"
   },
   {
-   "load": "125705",
-   "broker": "dana",
-   "date": "2026-12-08",
-   "when": "Tue 12/8",
-   "from": "Osceola, AR",
-   "to": "Houston, TX",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "36,264 lb",
-   "miles": 611,
-   "rate": 2500,
-   "rpm": 4.09,
-   "notes": "611 miles · tarped",
-   "tag": "Today"
-  },
-  {
    "load": "125706",
    "broker": "dana",
    "date": "2026-12-08",
@@ -252,6 +236,22 @@
    "rate": 2100,
    "rpm": 3.28,
    "notes": "640 miles · tarped",
+   "tag": "Today"
+  },
+  {
+   "load": "125759",
+   "broker": "dana",
+   "date": "2026-12-08",
+   "when": "Tue 12/8",
+   "from": "Osceola, AR",
+   "to": "Portage, IN",
+   "equip": "Flatbed / stepdeck",
+   "freight": "(1) coil - superior steel (br2)",
+   "weight": "38,809 lb",
+   "miles": 492,
+   "rate": 2100,
+   "rpm": 4.27,
+   "notes": "492 miles · tarped",
    "tag": "Today"
   },
   {
@@ -381,6 +381,22 @@
    "rpm": 4.02,
    "notes": "261 miles",
    "tag": "Flatbed"
+  },
+  {
+   "load": "125766",
+   "broker": "pam",
+   "date": "2026-12-10",
+   "when": "Thu 12/10",
+   "from": "Excelsior Springs, MO",
+   "to": "Roeland Park, KS",
+   "equip": "Flatbed 53'",
+   "freight": "Const material",
+   "weight": "45,000 lb",
+   "miles": 35,
+   "rate": 600,
+   "rpm": 17.14,
+   "notes": "35 miles · same-day delivery",
+   "tag": "Local"
   },
   {
    "load": "125747",
