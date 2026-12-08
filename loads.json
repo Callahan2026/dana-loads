@@ -1,6 +1,6 @@
 {
- "updated": "Tue, Dec 8 · 1:43 PM",
- "updated_iso": "2026-12-08T13:43:11-06:00",
+ "updated": "Tue, Dec 8 · 2:42 PM",
+ "updated_iso": "2026-12-08T14:42:52-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -191,22 +191,6 @@
    "tag": "Today"
   },
   {
-   "load": "125758",
-   "broker": "dana",
-   "date": "2026-12-08",
-   "when": "Tue 12/8",
-   "from": "Fort Smith, AR",
-   "to": "Lemont, IL",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Lumber",
-   "weight": "Call for weight",
-   "miles": 640,
-   "rate": 2100,
-   "rpm": 3.28,
-   "notes": "640 miles · tarped",
-   "tag": "Today"
-  },
-  {
    "load": "125759",
    "broker": "dana",
    "date": "2026-12-08",
@@ -220,22 +204,6 @@
    "rate": 2100,
    "rpm": 4.27,
    "notes": "492 miles · tarped",
-   "tag": "Today"
-  },
-  {
-   "load": "125662",
-   "broker": "cait",
-   "date": "2026-12-08",
-   "when": "Tue 12/8",
-   "from": "Gibraltar, MI",
-   "to": "Hastings, NE",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Coils - 2",
-   "weight": "36,240 lb",
-   "miles": 881,
-   "rate": 2700,
-   "rpm": 3.06,
-   "notes": "881 miles · tarped",
    "tag": "Today"
   },
   {
@@ -293,7 +261,7 @@
    "when": "Wed 12/9",
    "from": "Mountain Grove, MO",
    "to": "Norfolk, NE",
-   "equip": "Flatbed / tarp",
+   "equip": "Flatbed",
    "freight": "Steel tubes",
    "weight": "43,867 lb",
    "miles": 470,
@@ -351,6 +319,22 @@
    "tag": "Flatbed"
   },
   {
+   "load": "125662",
+   "broker": "cait",
+   "date": "2026-12-09",
+   "when": "Wed 12/9",
+   "from": "Gibraltar, MI",
+   "to": "Hastings, NE",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Coils - 2",
+   "weight": "36,240 lb",
+   "miles": 881,
+   "rate": 2700,
+   "rpm": 3.06,
+   "notes": "881 miles · tarped",
+   "tag": "Tarped"
+  },
+  {
    "load": "125730",
    "broker": "cait",
    "date": "2026-12-09",
@@ -364,22 +348,6 @@
    "rate": null,
    "rpm": null,
    "notes": "140 miles",
-   "tag": "Flatbed"
-  },
-  {
-   "load": "125748",
-   "broker": "dana",
-   "date": "2026-12-10",
-   "when": "Thu 12/10",
-   "from": "Pleasant Hill, MO",
-   "to": "Manning, IA",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Lumber",
-   "weight": "Call for weight",
-   "miles": 255,
-   "rate": 950,
-   "rpm": 3.73,
-   "notes": "255 miles",
    "tag": "Flatbed"
   },
   {
