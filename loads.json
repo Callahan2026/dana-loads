@@ -383,22 +383,6 @@
    "tag": "Flatbed"
   },
   {
-   "load": "125766",
-   "broker": "pam",
-   "date": "2026-12-10",
-   "when": "Thu 12/10",
-   "from": "Excelsior Springs, MO",
-   "to": "Roeland Park, KS",
-   "equip": "Flatbed 53'",
-   "freight": "Const material",
-   "weight": "45,000 lb",
-   "miles": 35,
-   "rate": 600,
-   "rpm": 17.14,
-   "notes": "35 miles · same-day delivery",
-   "tag": "Local"
-  },
-  {
    "load": "125747",
    "broker": "cait",
    "date": "2026-12-10",
