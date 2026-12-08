@@ -1,6 +1,6 @@
 {
- "updated": "Tue, Dec 8 · 10:43 AM",
- "updated_iso": "2026-12-08T10:43:20-06:00",
+ "updated": "Tue, Dec 8 · 11:43 AM",
+ "updated_iso": "2026-12-08T11:43:18-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -252,6 +252,22 @@
    "rate": 2100,
    "rpm": 4.27,
    "notes": "492 miles · tarped",
+   "tag": "Today"
+  },
+  {
+   "load": "125768",
+   "broker": "dana",
+   "date": "2026-12-08",
+   "when": "Tue 12/8",
+   "from": "Pleasant Hill, MO",
+   "to": "Newton, KS",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Lumber",
+   "weight": "Call for weight",
+   "miles": 195,
+   "rate": null,
+   "rpm": null,
+   "notes": "195 miles",
    "tag": "Today"
   },
   {
