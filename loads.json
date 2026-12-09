@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 9 · 3:43 PM",
- "updated_iso": "2026-12-09T15:43:04-06:00",
+ "updated": "Wed, Dec 9 · 4:43 PM",
+ "updated_iso": "2026-12-09T16:43:40-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -396,6 +396,22 @@
    "rate": 1000,
    "rpm": 3.32,
    "notes": "301 miles",
+   "tag": "Flatbed"
+  },
+  {
+   "load": "125661",
+   "broker": "cait",
+   "date": "2026-12-10",
+   "when": "Thu 12/10",
+   "from": "Gibraltar, MI",
+   "to": "Hastings, NE",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Coils (2)",
+   "weight": "36,120 lb",
+   "miles": 881,
+   "rate": 2800,
+   "rpm": 3.18,
+   "notes": "881 miles",
    "tag": "Flatbed"
   },
   {
