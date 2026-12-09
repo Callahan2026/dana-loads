@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 9 · 9:32 AM",
- "updated_iso": "2026-12-09T09:32:02-06:00",
+ "updated": "Wed, Dec 9 · 9:43 AM",
+ "updated_iso": "2026-12-09T09:43:39-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -345,8 +345,8 @@
    "freight": "Steel beams / tubing / channel - 48' longest",
    "weight": "34,049 lb",
    "miles": 555,
-   "rate": null,
-   "rpm": null,
+   "rate": 1800,
+   "rpm": 3.24,
    "notes": "555 miles",
    "tag": "Today"
   },
