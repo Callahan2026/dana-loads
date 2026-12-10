@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 9 · 4:43 PM",
- "updated_iso": "2026-12-09T16:43:40-06:00",
+ "updated": "Wed, Dec 9 · 8:23 PM",
+ "updated_iso": "2026-12-09T20:23:11-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -175,22 +175,6 @@
    "tag": "Today"
   },
   {
-   "load": "125783",
-   "broker": "dana",
-   "date": "2026-12-09",
-   "when": "Wed 12/9",
-   "from": "North Bend, NE",
-   "to": "Grimes, IA",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Salt",
-   "weight": "Call for weight",
-   "miles": 200,
-   "rate": 800,
-   "rpm": 4.0,
-   "notes": "200 miles",
-   "tag": "Today"
-  },
-  {
    "load": "125784",
    "broker": "dana",
    "date": "2026-12-09",
@@ -285,22 +269,6 @@
    "rpm": 3.18,
    "notes": "881 miles · tarped",
    "tag": "Today"
-  },
-  {
-   "load": "125749",
-   "broker": "dana",
-   "date": "2026-12-10",
-   "when": "Thu 12/10",
-   "from": "Pleasant Hill, MO",
-   "to": "Denison, IA",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Lumber",
-   "weight": "Call for weight",
-   "miles": 261,
-   "rate": 1050,
-   "rpm": 4.02,
-   "notes": "261 miles",
-   "tag": "Flatbed"
   },
   {
    "load": "125796",
