@@ -1,6 +1,6 @@
 {
-  "updated": "Thu, Dec 10 · 12:42 PM",
-  "updated_iso": "2026-12-10T12:42:53-06:00",
+  "updated": "Thu, Dec 10 · 1:43 PM",
+  "updated_iso": "2026-12-10T13:43:35-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -44,22 +44,6 @@
       "rate": 2600,
       "rpm": 4.33,
       "notes": "601 miles · tarped",
-      "tag": "Today"
-    },
-    {
-      "load": "125680",
-      "broker": "dana",
-      "date": "2026-12-10",
-      "when": "Thu 12/10",
-      "from": "Kanopolis, KS",
-      "to": "Kansas City, KS",
-      "equip": "Van 53'",
-      "freight": "Bagged salt - 17plts",
-      "weight": "42,800 lb",
-      "miles": 210,
-      "rate": 800,
-      "rpm": 3.81,
-      "notes": "210 miles",
       "tag": "Today"
     },
     {
@@ -175,35 +159,19 @@
       "tag": "Today"
     },
     {
-      "load": "125730",
-      "broker": "dana",
-      "date": "2026-12-11",
-      "when": "Fri 12/11",
-      "from": "Pleasant Hill, MO",
-      "to": "Pulaski, IA",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Lumber products",
-      "weight": "Call for weight",
-      "miles": 227,
-      "rate": 900,
-      "rpm": 3.96,
-      "notes": "227 miles",
-      "tag": "Flatbed"
-    },
-    {
-      "load": "125824",
+      "load": "125832",
       "broker": "dana",
       "date": "2026-12-11",
       "when": "Fri 12/11",
       "from": "Kansas City, MO",
-      "to": "Bella Vista, AR",
+      "to": "Cassville, MO",
       "equip": "Flatbed / stepdeck",
       "freight": "Lumber",
-      "weight": "48,950 lb",
-      "miles": 215,
+      "weight": "44,170 lb",
+      "miles": 210,
       "rate": 700,
-      "rpm": 3.26,
-      "notes": "215 miles",
+      "rpm": 3.33,
+      "notes": "210 miles",
       "tag": "Flatbed"
     },
     {
