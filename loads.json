@@ -1,6 +1,6 @@
 {
-  "updated": "Thu, Dec 10 · 3:43 PM",
-  "updated_iso": "2026-12-10T15:43:19-06:00",
+  "updated": "Thu, Dec 10 · 3:47 PM",
+  "updated_iso": "2026-12-10T15:47:51-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -76,6 +76,38 @@
       "rate": 950,
       "rpm": 2.88,
       "notes": "330 miles",
+      "tag": "Today"
+    },
+    {
+      "load": "125835",
+      "broker": "dana",
+      "date": "2026-12-10",
+      "when": "Thu 12/10",
+      "from": "Sergeant Bluff, IA",
+      "to": "Overland Park, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Brick",
+      "weight": "Call for weight",
+      "miles": 281,
+      "rate": 1100,
+      "rpm": 3.91,
+      "notes": "281 miles",
+      "tag": "Today"
+    },
+    {
+      "load": "125836",
+      "broker": "dana",
+      "date": "2026-12-10",
+      "when": "Thu 12/10",
+      "from": "Sergeant Bluff, IA",
+      "to": "Overland Park, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Brick",
+      "weight": "Call for weight",
+      "miles": 281,
+      "rate": 1100,
+      "rpm": 3.91,
+      "notes": "281 miles",
       "tag": "Today"
     },
     {
@@ -173,6 +205,22 @@
       "rpm": 3.94,
       "notes": "165 miles",
       "tag": "Flatbed"
+    },
+    {
+      "load": "125834",
+      "broker": "dana",
+      "date": "2026-12-11",
+      "when": "Fri 12/11",
+      "from": "Sergeant Bluff, IA",
+      "to": "Topeka, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Brick",
+      "weight": "Call for weight",
+      "miles": 280,
+      "rate": 900,
+      "rpm": 3.21,
+      "notes": "280 miles · tarped",
+      "tag": "Tarped"
     },
     {
       "load": "125806",
