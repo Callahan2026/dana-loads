@@ -1,6 +1,6 @@
 {
-  "updated": "Thu, Dec 10 · 2:43 PM",
-  "updated_iso": "2026-12-10T14:43:02-06:00",
+  "updated": "Thu, Dec 10 · 3:43 PM",
+  "updated_iso": "2026-12-10T15:43:19-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -44,22 +44,6 @@
       "rate": 2600,
       "rpm": 4.33,
       "notes": "601 miles · tarped",
-      "tag": "Today"
-    },
-    {
-      "load": "125736",
-      "broker": "dana",
-      "date": "2026-12-10",
-      "when": "Thu 12/10",
-      "from": "Adel, IA",
-      "to": "Kansas City, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Bricks",
-      "weight": "Call for weight",
-      "miles": 310,
-      "rate": 800,
-      "rpm": 2.58,
-      "notes": "310 miles · tarped",
       "tag": "Today"
     },
     {
@@ -143,6 +127,22 @@
       "tag": "Today"
     },
     {
+      "load": "125736",
+      "broker": "dana",
+      "date": "2026-12-11",
+      "when": "Fri 12/11",
+      "from": "Adel, IA",
+      "to": "Kansas City, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Bricks",
+      "weight": "Call for weight",
+      "miles": 310,
+      "rate": 800,
+      "rpm": 2.58,
+      "notes": "310 miles · tarped",
+      "tag": "Tarped"
+    },
+    {
       "load": "125832",
       "broker": "dana",
       "date": "2026-12-11",
@@ -164,14 +164,14 @@
       "date": "2026-12-11",
       "when": "Fri 12/11",
       "from": "Kansas City, MO",
-      "to": "Cassville, MO",
+      "to": "Neosho, MO",
       "equip": "Flatbed / stepdeck",
       "freight": "Lumber",
       "weight": "43,580 lb",
-      "miles": 210,
-      "rate": 700,
-      "rpm": 3.33,
-      "notes": "210 miles",
+      "miles": 165,
+      "rate": 650,
+      "rpm": 3.94,
+      "notes": "165 miles",
       "tag": "Flatbed"
     },
     {
