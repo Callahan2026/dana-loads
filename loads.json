@@ -1,6 +1,6 @@
 {
-  "updated": "Thu, Dec 10 · 9:43 AM",
-  "updated_iso": "2026-12-10T09:43:05-06:00",
+  "updated": "Thu, Dec 10 · 10:43 AM",
+  "updated_iso": "2026-12-10T10:43:05-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -207,6 +207,38 @@
       "tag": "Today"
     },
     {
+      "load": "125825",
+      "broker": "dana",
+      "date": "2026-12-10",
+      "when": "Thu 12/10",
+      "from": "North Bend, NE",
+      "to": "Grimes, IA",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Salt",
+      "weight": "Call for weight",
+      "miles": 200,
+      "rate": 800,
+      "rpm": 4.0,
+      "notes": "200 miles",
+      "tag": "Today"
+    },
+    {
+      "load": "125826",
+      "broker": "dana",
+      "date": "2026-12-10",
+      "when": "Thu 12/10",
+      "from": "Pleasant Hill, MO",
+      "to": "West Des Moines, IA",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Lumber products",
+      "weight": "Call for weight",
+      "miles": 212,
+      "rate": 900,
+      "rpm": 4.25,
+      "notes": "212 miles",
+      "tag": "Today"
+    },
+    {
       "load": "125661",
       "broker": "cait",
       "date": "2026-12-10",
@@ -239,22 +271,6 @@
       "tag": "Today"
     },
     {
-      "load": "125730",
-      "broker": "cait",
-      "date": "2026-12-10",
-      "when": "Thu 12/10",
-      "from": "Fredonia, KS",
-      "to": "Kansas City, KS",
-      "equip": "Flatbed 48'",
-      "freight": "Steel - no tarps",
-      "weight": "Call for weight",
-      "miles": 140,
-      "rate": 700,
-      "rpm": 5.0,
-      "notes": "140 miles",
-      "tag": "Today"
-    },
-    {
       "load": "125747",
       "broker": "cait",
       "date": "2026-12-10",
@@ -271,19 +287,35 @@
       "tag": "Today"
     },
     {
-      "load": "125790",
+      "load": "125730",
       "broker": "dana",
       "date": "2026-12-11",
       "when": "Fri 12/11",
       "from": "Pleasant Hill, MO",
-      "to": "West Des Moines, IA",
+      "to": "Pulaski, IA",
       "equip": "Flatbed / stepdeck",
       "freight": "Lumber products",
       "weight": "Call for weight",
-      "miles": 212,
+      "miles": 227,
       "rate": 900,
-      "rpm": 4.25,
-      "notes": "212 miles",
+      "rpm": 3.96,
+      "notes": "227 miles",
+      "tag": "Flatbed"
+    },
+    {
+      "load": "125824",
+      "broker": "dana",
+      "date": "2026-12-11",
+      "when": "Fri 12/11",
+      "from": "Kansas City, MO",
+      "to": "Bella Vista, AR",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Lumber",
+      "weight": "48,950 lb",
+      "miles": 215,
+      "rate": 700,
+      "rpm": 3.26,
+      "notes": "215 miles",
       "tag": "Flatbed"
     },
     {
@@ -300,6 +332,22 @@
       "rate": 2500,
       "rpm": 3.12,
       "notes": "800 miles",
+      "tag": "Flatbed"
+    },
+    {
+      "load": "125823",
+      "broker": "cait",
+      "date": "2026-12-14",
+      "when": "Mon 12/14",
+      "from": "St Louis, MO",
+      "to": "Johns Island, SC",
+      "equip": "Flatbed 48'",
+      "freight": "Stone",
+      "weight": "24,000 lb",
+      "miles": 865,
+      "rate": null,
+      "rpm": null,
+      "notes": "865 miles",
       "tag": "Flatbed"
     },
     {
