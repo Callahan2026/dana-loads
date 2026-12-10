@@ -1,6 +1,6 @@
 {
-  "updated": "Thu, Dec 10 · 11:43 AM",
-  "updated_iso": "2026-12-10T11:43:18-06:00",
+  "updated": "Thu, Dec 10 · 12:42 PM",
+  "updated_iso": "2026-12-10T12:42:53-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -63,22 +63,6 @@
       "tag": "Today"
     },
     {
-      "load": "125702",
-      "broker": "dana",
-      "date": "2026-12-10",
-      "when": "Thu 12/10",
-      "from": "Osceola, AR",
-      "to": "Terrell, TX",
-      "equip": "Flatbed / stepdeck",
-      "freight": "2 coils",
-      "weight": "36,972 lb",
-      "miles": 470,
-      "rate": 2100,
-      "rpm": 4.47,
-      "notes": "470 miles · tarped",
-      "tag": "Today"
-    },
-    {
       "load": "125736",
       "broker": "dana",
       "date": "2026-12-10",
@@ -111,38 +95,6 @@
       "tag": "Today"
     },
     {
-      "load": "125786",
-      "broker": "dana",
-      "date": "2026-12-10",
-      "when": "Thu 12/10",
-      "from": "North Bend, NE",
-      "to": "Wichita, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Salt",
-      "weight": "Call for weight",
-      "miles": 310,
-      "rate": 1100,
-      "rpm": 3.55,
-      "notes": "310 miles",
-      "tag": "Today"
-    },
-    {
-      "load": "125787",
-      "broker": "dana",
-      "date": "2026-12-10",
-      "when": "Thu 12/10",
-      "from": "North Bend, NE",
-      "to": "Wichita, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Salt",
-      "weight": "Call for weight",
-      "miles": 310,
-      "rate": 1100,
-      "rpm": 3.55,
-      "notes": "310 miles",
-      "tag": "Today"
-    },
-    {
       "load": "125795",
       "broker": "dana",
       "date": "2026-12-10",
@@ -156,22 +108,6 @@
       "rate": 950,
       "rpm": 2.88,
       "notes": "330 miles",
-      "tag": "Today"
-    },
-    {
-      "load": "125797",
-      "broker": "dana",
-      "date": "2026-12-10",
-      "when": "Thu 12/10",
-      "from": "Kansas City, KS",
-      "to": "Rolla, MO",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Railroad ties",
-      "weight": "Call for weight",
-      "miles": 219,
-      "rate": 750,
-      "rpm": 3.42,
-      "notes": "219 miles",
       "tag": "Today"
     },
     {
@@ -287,22 +223,6 @@
       "tag": "Flatbed"
     },
     {
-      "load": "125829",
-      "broker": "dana",
-      "date": "2026-12-14",
-      "when": "Mon 12/14",
-      "from": "Memphis, TN",
-      "to": "Topeka, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Steel sheets",
-      "weight": "44,700 lb",
-      "miles": 523,
-      "rate": 2300,
-      "rpm": 4.4,
-      "notes": "523 miles · tarped",
-      "tag": "Tarped"
-    },
-    {
       "load": "125823",
       "broker": "cait",
       "date": "2026-12-14",
@@ -317,6 +237,38 @@
       "rpm": null,
       "notes": "865 miles",
       "tag": "Flatbed"
+    },
+    {
+      "load": "125786",
+      "broker": "dana",
+      "date": "2026-12-15",
+      "when": "Tue 12/15",
+      "from": "Blytheville, AR",
+      "to": "Kansas City, MO",
+      "equip": "Flatbed / stepdeck",
+      "freight": "(1) coil",
+      "weight": "45,000 lb",
+      "miles": 430,
+      "rate": 2000,
+      "rpm": 4.65,
+      "notes": "430 miles · tarped",
+      "tag": "Tarped"
+    },
+    {
+      "load": "125787",
+      "broker": "dana",
+      "date": "2026-12-15",
+      "when": "Tue 12/15",
+      "from": "Blytheville, AR",
+      "to": "Kansas City, MO",
+      "equip": "Flatbed / stepdeck",
+      "freight": "(1) coil",
+      "weight": "45,000 lb",
+      "miles": 430,
+      "rate": 2000,
+      "rpm": 4.65,
+      "notes": "430 miles · tarped",
+      "tag": "Tarped"
     },
     {
       "load": "125817",
