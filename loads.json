@@ -1,6 +1,6 @@
 {
- "updated": "Fri, Dec 11 · 11:43 AM",
- "updated_iso": "2026-12-11T11:43:11-06:00",
+ "updated": "Fri, Dec 11 · 12:43 PM",
+ "updated_iso": "2026-12-11T12:43:12-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -156,22 +156,6 @@
    "rate": 750,
    "rpm": 6.15,
    "notes": "122 miles",
-   "tag": "Today"
-  },
-  {
-   "load": "125848",
-   "broker": "cait",
-   "date": "2026-12-11",
-   "when": "Fri 12/11",
-   "from": "Medina, OH",
-   "to": "Chesterfield, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Steel tubing - tarped",
-   "weight": "43,000 lb",
-   "miles": 554,
-   "rate": 2000,
-   "rpm": 3.61,
-   "notes": "554 miles · tarped",
    "tag": "Today"
   },
   {
