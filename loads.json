@@ -1,6 +1,6 @@
 {
- "updated": "Fri, Dec 11 · 2:42 PM",
- "updated_iso": "2026-12-11T14:42:00-06:00",
+ "updated": "Fri, Dec 11 · 4:43 PM",
+ "updated_iso": "2026-12-11T16:43:00-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -207,22 +207,6 @@
    "tag": "Tarped"
   },
   {
-   "load": "125850",
-   "broker": "dana",
-   "date": "2026-12-14",
-   "when": "Mon 12/14",
-   "from": "Pleasant Hill, MO",
-   "to": "Derby, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Lumber",
-   "weight": "Call for weight",
-   "miles": 210,
-   "rate": 900,
-   "rpm": 4.29,
-   "notes": "210 miles",
-   "tag": "Flatbed"
-  },
-  {
    "load": "125851",
    "broker": "dana",
    "date": "2026-12-14",
@@ -285,6 +269,22 @@
    "rpm": null,
    "notes": "323 miles",
    "tag": "Flatbed"
+  },
+  {
+   "load": "125856",
+   "broker": "dana",
+   "date": "2026-12-15",
+   "when": "Tue 12/15",
+   "from": "Osceola, AR",
+   "to": "Warrenton, MO",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Slit skidded coils",
+   "weight": "45,000 lb",
+   "miles": 277,
+   "rate": 1400,
+   "rpm": 5.05,
+   "notes": "277 miles · tarped",
+   "tag": "Tarped"
   },
   {
    "load": "125817",
