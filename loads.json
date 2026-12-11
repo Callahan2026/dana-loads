@@ -1,6 +1,6 @@
 {
-  "updated": "Fri, Dec 11 · 8:43 AM",
-  "updated_iso": "2026-12-11T08:43:02-06:00",
+  "updated": "Fri, Dec 11 · 9:43 AM",
+  "updated_iso": "2026-12-11T09:43:21-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -111,19 +111,35 @@
       "tag": "Today"
     },
     {
-      "load": "125833",
+      "load": "125840",
       "broker": "dana",
       "date": "2026-12-11",
       "when": "Fri 12/11",
-      "from": "Kansas City, MO",
-      "to": "Neosho, MO",
+      "from": "Pleasant Hill, MO",
+      "to": "Versailles, MO",
       "equip": "Flatbed / stepdeck",
-      "freight": "Lumber",
-      "weight": "43,580 lb",
-      "miles": 165,
-      "rate": 650,
-      "rpm": 3.94,
-      "notes": "165 miles",
+      "freight": "Lumber products",
+      "weight": "Call for weight",
+      "miles": 97,
+      "rate": 500,
+      "rpm": 5.15,
+      "notes": "97 miles",
+      "tag": "Today"
+    },
+    {
+      "load": "125844",
+      "broker": "pam",
+      "date": "2026-12-11",
+      "when": "Fri 12/11",
+      "from": "Olathe, KS",
+      "to": "Cedar Rapids, IA",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Plastice stick pipe/2-sm plts",
+      "weight": "600 lb",
+      "miles": 0,
+      "rate": 700,
+      "rpm": null,
+      "notes": "",
       "tag": "Today"
     },
     {
@@ -221,6 +237,38 @@
       "rpm": 3.21,
       "notes": "280 miles · tarped",
       "tag": "Tarped"
+    },
+    {
+      "load": "125841",
+      "broker": "dana",
+      "date": "2026-12-15",
+      "when": "Tue 12/15",
+      "from": "Pleasant Hill, MO",
+      "to": "Lincoln, NE",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Lumber products",
+      "weight": "Call for weight",
+      "miles": 233,
+      "rate": 900,
+      "rpm": 3.86,
+      "notes": "233 miles",
+      "tag": "Flatbed"
+    },
+    {
+      "load": "125842",
+      "broker": "dana",
+      "date": "2026-12-15",
+      "when": "Tue 12/15",
+      "from": "Pleasant Hill, MO",
+      "to": "Lincoln, NE",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Lumber products",
+      "weight": "Call for weight",
+      "miles": 233,
+      "rate": 900,
+      "rpm": 3.86,
+      "notes": "233 miles",
+      "tag": "Flatbed"
     },
     {
       "load": "125817",
