@@ -1,6 +1,6 @@
 {
- "updated": "Fri, Dec 11 · 10:43 AM",
- "updated_iso": "2026-12-11T10:43:07-06:00",
+ "updated": "Fri, Dec 11 · 11:43 AM",
+ "updated_iso": "2026-12-11T11:43:11-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -30,22 +30,6 @@
   }
  },
  "loads": [
-  {
-   "load": "125674",
-   "broker": "dana",
-   "date": "2026-12-11",
-   "when": "Fri 12/11",
-   "from": "Osceola, AR",
-   "to": "Troy, TX",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(2) coils",
-   "weight": "44,262 lb",
-   "miles": 601,
-   "rate": 2600,
-   "rpm": 4.33,
-   "notes": "601 miles · tarped",
-   "tag": "Today"
-  },
   {
    "load": "125736",
    "broker": "dana",
@@ -175,6 +159,38 @@
    "tag": "Today"
   },
   {
+   "load": "125848",
+   "broker": "cait",
+   "date": "2026-12-11",
+   "when": "Fri 12/11",
+   "from": "Medina, OH",
+   "to": "Chesterfield, MO",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Steel tubing - tarped",
+   "weight": "43,000 lb",
+   "miles": 554,
+   "rate": 2000,
+   "rpm": 3.61,
+   "notes": "554 miles · tarped",
+   "tag": "Today"
+  },
+  {
+   "load": "125849",
+   "broker": "cait",
+   "date": "2026-12-11",
+   "when": "Fri 12/11",
+   "from": "Medina, OH",
+   "to": "Chesterfield, MO",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Steel tubing - tarped",
+   "weight": "43,000 lb",
+   "miles": 554,
+   "rate": 2000,
+   "rpm": 3.61,
+   "notes": "554 miles · tarped",
+   "tag": "Today"
+  },
+  {
    "load": "125806",
    "broker": "dana",
    "date": "2026-12-14",
@@ -253,22 +269,6 @@
    "rpm": 3.21,
    "notes": "280 miles · tarped",
    "tag": "Tarped"
-  },
-  {
-   "load": "125842",
-   "broker": "dana",
-   "date": "2026-12-15",
-   "when": "Tue 12/15",
-   "from": "Pleasant Hill, MO",
-   "to": "Lincoln, NE",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Lumber products",
-   "weight": "Call for weight",
-   "miles": 233,
-   "rate": 900,
-   "rpm": 3.86,
-   "notes": "233 miles",
-   "tag": "Flatbed"
   },
   {
    "load": "125817",
