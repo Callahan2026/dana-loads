@@ -1,6 +1,6 @@
 {
-  "updated": "Fri, Dec 11 · 8:05 AM",
-  "updated_iso": "2026-12-11T08:05:20-06:00",
+  "updated": "Fri, Dec 11 · 8:43 AM",
+  "updated_iso": "2026-12-11T08:43:02-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -236,6 +236,22 @@
       "rate": null,
       "rpm": null,
       "notes": "763 miles",
+      "tag": "Flatbed"
+    },
+    {
+      "load": "125838",
+      "broker": "pam",
+      "date": "2026-12-15",
+      "when": "Tue 12/15",
+      "from": "St Croix Falls, WI",
+      "to": "Blue Springs, MO",
+      "equip": "Van 53'",
+      "freight": "Horse muffins/28-plts",
+      "weight": "27,316 lb",
+      "miles": 500,
+      "rate": 1300,
+      "rpm": 2.6,
+      "notes": "500 miles",
       "tag": "Flatbed"
     },
     {
