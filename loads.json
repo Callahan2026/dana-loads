@@ -1,6 +1,6 @@
 {
- "updated": "Fri, Dec 11 · 1:43 PM",
- "updated_iso": "2026-12-11T13:43:00-06:00",
+ "updated": "Fri, Dec 11 · 2:42 PM",
+ "updated_iso": "2026-12-11T14:42:00-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -156,38 +156,6 @@
    "rate": 2800,
    "rpm": 3.18,
    "notes": "881 miles · tarped",
-   "tag": "Today"
-  },
-  {
-   "load": "125747",
-   "broker": "cait",
-   "date": "2026-12-11",
-   "when": "Fri 12/11",
-   "from": "Haxtun, CO",
-   "to": "North Platte, NE",
-   "equip": "Stepdeck 53'",
-   "freight": "Terex th 8420, scissor lift and genie s-40",
-   "weight": "36,000 lb",
-   "miles": 122,
-   "rate": 750,
-   "rpm": 6.15,
-   "notes": "122 miles",
-   "tag": "Today"
-  },
-  {
-   "load": "125849",
-   "broker": "cait",
-   "date": "2026-12-11",
-   "when": "Fri 12/11",
-   "from": "Medina, OH",
-   "to": "Chesterfield, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Steel tubing - tarped",
-   "weight": "43,000 lb",
-   "miles": 554,
-   "rate": 2000,
-   "rpm": 3.61,
-   "notes": "554 miles · tarped",
    "tag": "Today"
   },
   {
