@@ -1,6 +1,6 @@
 {
- "updated": "Fri, Dec 11 · 12:43 PM",
- "updated_iso": "2026-12-11T12:43:12-06:00",
+ "updated": "Fri, Dec 11 · 1:43 PM",
+ "updated_iso": "2026-12-11T13:43:00-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -108,6 +108,22 @@
    "rate": 500,
    "rpm": 5.15,
    "notes": "97 miles",
+   "tag": "Today"
+  },
+  {
+   "load": "125853",
+   "broker": "dana",
+   "date": "2026-12-11",
+   "when": "Fri 12/11",
+   "from": "Pleasant Hill, MO",
+   "to": "Fairfield, IA",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Lumber",
+   "weight": "Call for weight",
+   "miles": 270,
+   "rate": null,
+   "rpm": null,
+   "notes": "270 miles",
    "tag": "Today"
   },
   {
@@ -223,6 +239,38 @@
    "tag": "Tarped"
   },
   {
+   "load": "125850",
+   "broker": "dana",
+   "date": "2026-12-14",
+   "when": "Mon 12/14",
+   "from": "Pleasant Hill, MO",
+   "to": "Derby, KS",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Lumber",
+   "weight": "Call for weight",
+   "miles": 210,
+   "rate": 900,
+   "rpm": 4.29,
+   "notes": "210 miles",
+   "tag": "Flatbed"
+  },
+  {
+   "load": "125851",
+   "broker": "dana",
+   "date": "2026-12-14",
+   "when": "Mon 12/14",
+   "from": "Pleasant Hill, MO",
+   "to": "Wichita, KS",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Lumber",
+   "weight": "Call for weight",
+   "miles": 204,
+   "rate": 900,
+   "rpm": 4.41,
+   "notes": "204 miles",
+   "tag": "Flatbed"
+  },
+  {
    "load": "125845",
    "broker": "pam",
    "date": "2026-12-14",
@@ -253,6 +301,22 @@
    "rpm": 3.21,
    "notes": "280 miles · tarped",
    "tag": "Tarped"
+  },
+  {
+   "load": "125852",
+   "broker": "dana",
+   "date": "2026-12-15",
+   "when": "Tue 12/15",
+   "from": "Pleasant Hill, MO",
+   "to": "Grand Island, NE",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Lumber",
+   "weight": "Call for weight",
+   "miles": 323,
+   "rate": null,
+   "rpm": null,
+   "notes": "323 miles",
+   "tag": "Flatbed"
   },
   {
    "load": "125817",
