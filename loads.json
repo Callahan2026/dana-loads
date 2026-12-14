@@ -1,6 +1,6 @@
 {
- "updated": "Mon, Dec 14 · 2:43 PM",
- "updated_iso": "2026-12-14T14:43:09-06:00",
+ "updated": "Mon, Dec 14 · 5:29 PM",
+ "updated_iso": "2026-12-14T17:29:30-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -30,22 +30,6 @@
   }
  },
  "loads": [
-  {
-   "load": "125662",
-   "broker": "cait",
-   "date": "2026-12-14",
-   "when": "Mon 12/14",
-   "from": "Gibraltar, MI",
-   "to": "Hastings, NE",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Coils - 2",
-   "weight": "36,240 lb",
-   "miles": 881,
-   "rate": 2800,
-   "rpm": 3.18,
-   "notes": "881 miles · tarped",
-   "tag": "Today"
-  },
   {
    "load": "125736",
    "broker": "dana",
@@ -143,6 +127,22 @@
    "tag": "Today"
   },
   {
+   "load": "125662",
+   "broker": "cait",
+   "date": "2026-12-14",
+   "when": "Mon 12/14",
+   "from": "Gibraltar, MI",
+   "to": "Hastings, NE",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Coils - 2",
+   "weight": "36,240 lb",
+   "miles": 881,
+   "rate": 2800,
+   "rpm": 3.18,
+   "notes": "881 miles · tarped",
+   "tag": "Today"
+  },
+  {
    "load": "125866",
    "broker": "dana",
    "date": "2026-12-15",
@@ -236,22 +236,6 @@
    "rate": 800,
    "rpm": 4.88,
    "notes": "164 miles",
-   "tag": "Flatbed"
-  },
-  {
-   "load": "125836",
-   "broker": "dana",
-   "date": "2026-12-28",
-   "when": "Mon 12/28",
-   "from": "Shawnee, KS",
-   "to": "Joplin, MO",
-   "equip": "Flatbed 48'",
-   "freight": "Paving stones",
-   "weight": "45,217 lb",
-   "miles": 173,
-   "rate": 800,
-   "rpm": 4.62,
-   "notes": "173 miles",
    "tag": "Flatbed"
   }
  ]
