@@ -1,6 +1,6 @@
 {
- "updated": "Mon, Dec 14 · 5:29 PM",
- "updated_iso": "2026-12-14T17:29:30-06:00",
+ "updated": "Mon, Dec 14 · 5:43 PM",
+ "updated_iso": "2026-12-14T17:43:15-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -213,7 +213,7 @@
    "when": "Thu 12/17",
    "from": "Kansas City, KS",
    "to": "Tontitown, AR",
-   "equip": "Van 53'",
+   "equip": "Van - 53'",
    "freight": "Dog food on plts",
    "weight": "40,000 lb",
    "miles": 227,
