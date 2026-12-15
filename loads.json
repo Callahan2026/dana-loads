@@ -1,6 +1,6 @@
 {
- "updated": "Tue, Dec 15 · 8:43 AM",
- "updated_iso": "2026-12-15T08:43:55-06:00",
+ "updated": "Tue, Dec 15 · 9:43 AM",
+ "updated_iso": "2026-12-15T09:43:03-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -44,22 +44,6 @@
    "rate": 800,
    "rpm": 2.58,
    "notes": "310 miles · tarped",
-   "tag": "Today"
-  },
-  {
-   "load": "125795",
-   "broker": "dana",
-   "date": "2026-12-15",
-   "when": "Tue 12/15",
-   "from": "Wister, OK",
-   "to": "Wichita, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Stone",
-   "weight": "Call for weight",
-   "miles": 330,
-   "rate": 950,
-   "rpm": 2.88,
-   "notes": "330 miles",
    "tag": "Today"
   },
   {
@@ -143,22 +127,6 @@
    "tag": "Today"
   },
   {
-   "load": "125868",
-   "broker": "dana",
-   "date": "2026-12-15",
-   "when": "Tue 12/15",
-   "from": "North Bend, NE",
-   "to": "Des Moines, IA",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Salt",
-   "weight": "Call for weight",
-   "miles": 200,
-   "rate": 800,
-   "rpm": 4.0,
-   "notes": "200 miles",
-   "tag": "Today"
-  },
-  {
    "load": "125885",
    "broker": "dana",
    "date": "2026-12-15",
@@ -172,6 +140,22 @@
    "rate": 750,
    "rpm": 3.25,
    "notes": "231 miles",
+   "tag": "Today"
+  },
+  {
+   "load": "125890",
+   "broker": "dana",
+   "date": "2026-12-15",
+   "when": "Tue 12/15",
+   "from": "Plumerville, AR",
+   "to": "Pacific, MO",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Lumber",
+   "weight": "Call for weight",
+   "miles": 323,
+   "rate": 1460,
+   "rpm": 4.52,
+   "notes": "323 miles",
    "tag": "Today"
   },
   {
@@ -245,13 +229,29 @@
    "when": "Thu 12/17",
    "from": "Kansas City, KS",
    "to": "Tontitown, AR",
-   "equip": "Van - 53'",
+   "equip": "Van 53'",
    "freight": "Dog food on plts",
    "weight": "40,000 lb",
    "miles": 227,
    "rate": 900,
    "rpm": 3.96,
    "notes": "227 miles",
+   "tag": "Flatbed"
+  },
+  {
+   "load": "125889",
+   "broker": "pam",
+   "date": "2026-12-17",
+   "when": "Thu 12/17",
+   "from": "Pevely, MO",
+   "to": "TBD",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Styrofoam",
+   "weight": "3,000 lb",
+   "miles": 0,
+   "rate": 900,
+   "rpm": null,
+   "notes": "",
    "tag": "Flatbed"
   },
   {
