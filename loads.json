@@ -1,6 +1,6 @@
 {
- "updated": "Mon, Dec 14 · 5:43 PM",
- "updated_iso": "2026-12-14T17:43:15-06:00",
+ "updated": "Tue, Dec 15 · 8:43 AM",
+ "updated_iso": "2026-12-15T08:43:55-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -33,8 +33,8 @@
   {
    "load": "125736",
    "broker": "dana",
-   "date": "2026-12-14",
-   "when": "Mon 12/14",
+   "date": "2026-12-15",
+   "when": "Tue 12/15",
    "from": "Adel, IA",
    "to": "Kansas City, KS",
    "equip": "Flatbed / stepdeck",
@@ -49,8 +49,8 @@
   {
    "load": "125795",
    "broker": "dana",
-   "date": "2026-12-14",
-   "when": "Mon 12/14",
+   "date": "2026-12-15",
+   "when": "Tue 12/15",
    "from": "Wister, OK",
    "to": "Wichita, KS",
    "equip": "Flatbed / stepdeck",
@@ -65,8 +65,8 @@
   {
    "load": "125806",
    "broker": "dana",
-   "date": "2026-12-14",
-   "when": "Mon 12/14",
+   "date": "2026-12-15",
+   "when": "Tue 12/15",
    "from": "Sugarcreek, OH",
    "to": "Stilwell, KS",
    "equip": "Flatbed / stepdeck",
@@ -81,8 +81,8 @@
   {
    "load": "125835",
    "broker": "dana",
-   "date": "2026-12-14",
-   "when": "Mon 12/14",
+   "date": "2026-12-15",
+   "when": "Tue 12/15",
    "from": "Sergeant Bluff, IA",
    "to": "Topeka, KS",
    "equip": "Flatbed / stepdeck",
@@ -97,8 +97,8 @@
   {
    "load": "125840",
    "broker": "dana",
-   "date": "2026-12-14",
-   "when": "Mon 12/14",
+   "date": "2026-12-15",
+   "when": "Tue 12/15",
    "from": "Pleasant Hill, MO",
    "to": "Versailles, MO",
    "equip": "Flatbed / stepdeck",
@@ -113,8 +113,8 @@
   {
    "load": "125851",
    "broker": "dana",
-   "date": "2026-12-14",
-   "when": "Mon 12/14",
+   "date": "2026-12-15",
+   "when": "Tue 12/15",
    "from": "Pleasant Hill, MO",
    "to": "Wichita, KS",
    "equip": "Flatbed / stepdeck",
@@ -124,22 +124,6 @@
    "rate": 900,
    "rpm": 4.41,
    "notes": "204 miles",
-   "tag": "Today"
-  },
-  {
-   "load": "125662",
-   "broker": "cait",
-   "date": "2026-12-14",
-   "when": "Mon 12/14",
-   "from": "Gibraltar, MI",
-   "to": "Hastings, NE",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Coils - 2",
-   "weight": "36,240 lb",
-   "miles": 881,
-   "rate": 2800,
-   "rpm": 3.18,
-   "notes": "881 miles · tarped",
    "tag": "Today"
   },
   {
@@ -156,7 +140,7 @@
    "rate": 900,
    "rpm": 4.41,
    "notes": "204 miles",
-   "tag": "Flatbed"
+   "tag": "Today"
   },
   {
    "load": "125868",
@@ -172,7 +156,39 @@
    "rate": 800,
    "rpm": 4.0,
    "notes": "200 miles",
-   "tag": "Flatbed"
+   "tag": "Today"
+  },
+  {
+   "load": "125885",
+   "broker": "dana",
+   "date": "2026-12-15",
+   "when": "Tue 12/15",
+   "from": "Shawnee, KS",
+   "to": "Claremore, OK",
+   "equip": "Flatbed 48'",
+   "freight": "Paving stones",
+   "weight": "41,590 lb",
+   "miles": 231,
+   "rate": 750,
+   "rpm": 3.25,
+   "notes": "231 miles",
+   "tag": "Today"
+  },
+  {
+   "load": "125662",
+   "broker": "cait",
+   "date": "2026-12-15",
+   "when": "Tue 12/15",
+   "from": "Gibraltar, MI",
+   "to": "Hastings, NE",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Coils - 2",
+   "weight": "36,240 lb",
+   "miles": 881,
+   "rate": 2800,
+   "rpm": 3.18,
+   "notes": "881 miles · tarped",
+   "tag": "Today"
   },
   {
    "load": "125859",
@@ -189,6 +205,22 @@
    "rpm": 0.14,
    "notes": "701 miles · tarped",
    "tag": "Tarped"
+  },
+  {
+   "load": "125882",
+   "broker": "pam",
+   "date": "2026-12-16",
+   "when": "Wed 12/16",
+   "from": "Olathe, KS",
+   "to": "Clear Lake, SD",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Plastic stick gas pipe+2 skids",
+   "weight": "8,500 lb",
+   "miles": 464,
+   "rate": null,
+   "rpm": null,
+   "notes": "464 miles",
+   "tag": "Flatbed"
   },
   {
    "load": "125858",
@@ -220,6 +252,22 @@
    "rate": 900,
    "rpm": 3.96,
    "notes": "227 miles",
+   "tag": "Flatbed"
+  },
+  {
+   "load": "125884",
+   "broker": "dana",
+   "date": "2026-12-18",
+   "when": "Fri 12/18",
+   "from": "Shawnee, KS",
+   "to": "Little Rock, AR",
+   "equip": "Flatbed 48'",
+   "freight": "Paving stones",
+   "weight": "44,900 lb",
+   "miles": 451,
+   "rate": 1400,
+   "rpm": 3.1,
+   "notes": "451 miles",
    "tag": "Flatbed"
   },
   {
