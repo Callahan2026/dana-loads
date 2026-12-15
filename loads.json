@@ -1,6 +1,6 @@
 {
- "updated": "Tue, Dec 15 · 12:43 PM",
- "updated_iso": "2026-12-15T12:43:26-06:00",
+ "updated": "Tue, Dec 15 · 1:42 PM",
+ "updated_iso": "2026-12-15T13:42:00-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -191,22 +191,6 @@
    "tag": "Tarped"
   },
   {
-   "load": "125882",
-   "broker": "pam",
-   "date": "2026-12-16",
-   "when": "Wed 12/16",
-   "from": "Olathe, KS",
-   "to": "Clear Lake, SD",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Plastic stick gas pipe+2 skids",
-   "weight": "8,500 lb",
-   "miles": 464,
-   "rate": 1800,
-   "rpm": 3.88,
-   "notes": "464 miles",
-   "tag": "Flatbed"
-  },
-  {
    "load": "125858",
    "broker": "dana",
    "date": "2026-12-17",
@@ -236,22 +220,6 @@
    "rate": 900,
    "rpm": 3.96,
    "notes": "227 miles",
-   "tag": "Flatbed"
-  },
-  {
-   "load": "125894",
-   "broker": "dana",
-   "date": "2026-12-18",
-   "when": "Fri 12/18",
-   "from": "Osceola, AR",
-   "to": "Muskogee, OK",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "41,900 lb",
-   "miles": 440,
-   "rate": 1850,
-   "rpm": 4.2,
-   "notes": "440 miles",
    "tag": "Flatbed"
   },
   {
