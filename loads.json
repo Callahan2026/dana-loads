@@ -1,6 +1,6 @@
 {
- "updated": "Tue, Dec 15 · 3:43 PM",
- "updated_iso": "2026-12-15T15:43:00-06:00",
+ "updated": "Tue, Dec 15 · 5:42 PM",
+ "updated_iso": "2026-12-15T17:42:00-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -207,44 +207,12 @@
    "tag": "Tarped"
   },
   {
-   "load": "125913",
-   "broker": "dana",
-   "date": "2026-12-16",
-   "when": "Wed 12/16",
-   "from": "Portage, IN",
-   "to": "Mt Olive, IL",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Sheets",
-   "weight": "Call for weight",
-   "miles": 263,
-   "rate": 101,
-   "rpm": 0.38,
-   "notes": "263 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
-   "load": "125914",
-   "broker": "dana",
-   "date": "2026-12-16",
-   "when": "Wed 12/16",
-   "from": "Blytheville, AR",
-   "to": "Minneapolis, MN",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Sheets",
-   "weight": "46,000 lb",
-   "miles": 810,
-   "rate": 3500,
-   "rpm": 4.32,
-   "notes": "810 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
    "load": "125912",
    "broker": "dana",
    "date": "2026-12-17",
    "when": "Thu 12/17",
    "from": "West Des Moines, IA",
-   "to": "Odessa, MO",
+   "to": "Nashua, MO",
    "equip": "Flatbed / stepdeck",
    "freight": "Bricks",
    "weight": "45,203 lb",
@@ -285,6 +253,22 @@
    "rpm": 4.27,
    "notes": "492 miles",
    "tag": "Flatbed"
+  },
+  {
+   "load": "125917",
+   "broker": "dana",
+   "date": "2026-12-18",
+   "when": "Fri 12/18",
+   "from": "Memphis, TN",
+   "to": "Topeka, KS",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Steel sheets",
+   "weight": "44,700 lb",
+   "miles": 523,
+   "rate": 2300,
+   "rpm": 4.4,
+   "notes": "523 miles · tarped",
+   "tag": "Tarped"
   },
   {
    "load": "125785",
