@@ -1,6 +1,6 @@
 {
- "updated": "Tue, Dec 15 · 1:42 PM",
- "updated_iso": "2026-12-15T13:42:00-06:00",
+ "updated": "Tue, Dec 15 · 2:43 PM",
+ "updated_iso": "2026-12-15T14:43:00-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -220,6 +220,38 @@
    "rate": 900,
    "rpm": 3.96,
    "notes": "227 miles",
+   "tag": "Flatbed"
+  },
+  {
+   "load": "125908",
+   "broker": "dana",
+   "date": "2026-12-18",
+   "when": "Fri 12/18",
+   "from": "Osceola, AR",
+   "to": "Portage, IN",
+   "equip": "Flatbed / stepdeck",
+   "freight": "1 coil",
+   "weight": "41,230 lb",
+   "miles": 492,
+   "rate": 2100,
+   "rpm": 4.27,
+   "notes": "492 miles",
+   "tag": "Flatbed"
+  },
+  {
+   "load": "125909",
+   "broker": "dana",
+   "date": "2026-12-18",
+   "when": "Fri 12/18",
+   "from": "Osceola, AR",
+   "to": "Portage, IN",
+   "equip": "Flatbed / stepdeck",
+   "freight": "1 coil",
+   "weight": "44,820 lb",
+   "miles": 492,
+   "rate": 2100,
+   "rpm": 4.27,
+   "notes": "492 miles",
    "tag": "Flatbed"
   },
   {
