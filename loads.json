@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 16 · 11:45 AM",
- "updated_iso": "2026-12-16T11:45:28-06:00",
+ "updated": "Wed, Dec 16 · 12:43 PM",
+ "updated_iso": "2026-12-16T12:43:07-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -44,22 +44,6 @@
    "rate": 101,
    "rpm": 0.14,
    "notes": "701 miles · tarped",
-   "tag": "Today"
-  },
-  {
-   "load": "125898",
-   "broker": "dana",
-   "date": "2026-12-16",
-   "when": "Wed 12/16",
-   "from": "Lee's Summit, MO",
-   "to": "Bentonville, AR",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Cement/mortar mix",
-   "weight": "44,693 lb",
-   "miles": 202,
-   "rate": 725,
-   "rpm": 3.59,
-   "notes": "202 miles",
    "tag": "Today"
   },
   {
@@ -125,6 +109,22 @@
    "rpm": 3.18,
    "notes": "881 miles · tarped",
    "tag": "Today"
+  },
+  {
+   "load": "125898",
+   "broker": "dana",
+   "date": "2026-12-18",
+   "when": "Fri 12/18",
+   "from": "Pleasant Hill, MO",
+   "to": "Columbia, MO",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Lumber",
+   "weight": "Call for weight",
+   "miles": 123,
+   "rate": 600,
+   "rpm": 4.88,
+   "notes": "123 miles",
+   "tag": "Flatbed"
   },
   {
    "load": "125909",
