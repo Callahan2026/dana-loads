@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 16 · 10:43 AM",
- "updated_iso": "2026-12-16T10:43:33-06:00",
+ "updated": "Wed, Dec 16 · 11:42 AM",
+ "updated_iso": "2026-12-16T11:42:51-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -30,22 +30,6 @@
   }
  },
  "loads": [
-  {
-   "load": "125806",
-   "broker": "dana",
-   "date": "2026-12-16",
-   "when": "Wed 12/16",
-   "from": "Sugarcreek, OH",
-   "to": "Stilwell, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Bricks",
-   "weight": "Call for weight",
-   "miles": 800,
-   "rate": 2500,
-   "rpm": 3.12,
-   "notes": "800 miles",
-   "tag": "Today"
-  },
   {
    "load": "125859",
    "broker": "dana",
@@ -143,38 +127,6 @@
    "tag": "Today"
   },
   {
-   "load": "125683",
-   "broker": "pam",
-   "date": "2026-12-17",
-   "when": "Thu 12/17",
-   "from": "Kansas City, KS",
-   "to": "Tontitown, AR",
-   "equip": "Van 53'",
-   "freight": "Dog food on plts",
-   "weight": "40,000 lb",
-   "miles": 227,
-   "rate": 900,
-   "rpm": 3.96,
-   "notes": "227 miles",
-   "tag": "Flatbed"
-  },
-  {
-   "load": "125736",
-   "broker": "dana",
-   "date": "2026-12-18",
-   "when": "Fri 12/18",
-   "from": "Osceola, AR",
-   "to": "Parsons, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Steel sheets",
-   "weight": "45,000 lb",
-   "miles": 403,
-   "rate": 1800,
-   "rpm": 4.47,
-   "notes": "403 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
    "load": "125909",
    "broker": "dana",
    "date": "2026-12-18",
@@ -191,22 +143,6 @@
    "tag": "Flatbed"
   },
   {
-   "load": "125917",
-   "broker": "dana",
-   "date": "2026-12-18",
-   "when": "Fri 12/18",
-   "from": "Memphis, TN",
-   "to": "Topeka, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Steel sheets",
-   "weight": "44,700 lb",
-   "miles": 523,
-   "rate": 2300,
-   "rpm": 4.4,
-   "notes": "523 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
    "load": "125925",
    "broker": "dana",
    "date": "2026-12-18",
@@ -216,11 +152,59 @@
    "equip": "Flatbed",
    "freight": "Steel sheets",
    "weight": "45,000 lb",
-   "miles": 403,
-   "rate": 1900,
-   "rpm": 4.71,
-   "notes": "403 miles · tarped",
+   "miles": 388,
+   "rate": 1800,
+   "rpm": 4.64,
+   "notes": "388 miles · tarped",
    "tag": "Tarped"
+  },
+  {
+   "load": "125927",
+   "broker": "dana",
+   "date": "2026-12-18",
+   "when": "Fri 12/18",
+   "from": "Blytheville, AR",
+   "to": "Waterloo, IN",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Sheets",
+   "weight": "46,000 lb",
+   "miles": 560,
+   "rate": 101,
+   "rpm": 0.18,
+   "notes": "560 miles · tarped",
+   "tag": "Tarped"
+  },
+  {
+   "load": "125928",
+   "broker": "dana",
+   "date": "2026-12-18",
+   "when": "Fri 12/18",
+   "from": "Pleasant Hill, MO",
+   "to": "Kansas City, MO",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Lumber",
+   "weight": "Call for weight",
+   "miles": 37,
+   "rate": 350,
+   "rpm": 9.46,
+   "notes": "37 miles · same-day delivery",
+   "tag": "Local"
+  },
+  {
+   "load": "125683",
+   "broker": "pam",
+   "date": "2026-12-18",
+   "when": "Fri 12/18",
+   "from": "Kansas City, KS",
+   "to": "Tontitown, AR",
+   "equip": "Van 53'",
+   "freight": "Dog food on plts",
+   "weight": "40,000 lb",
+   "miles": 227,
+   "rate": 900,
+   "rpm": 3.96,
+   "notes": "227 miles",
+   "tag": "Flatbed"
   },
   {
    "load": "125785",
@@ -236,6 +220,22 @@
    "rate": 800,
    "rpm": 4.88,
    "notes": "164 miles",
+   "tag": "Flatbed"
+  },
+  {
+   "load": "125930",
+   "broker": "dana",
+   "date": "2026-12-21",
+   "when": "Mon 12/21",
+   "from": "West Des Moines, IA",
+   "to": "Kansas City, MO",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Bricks",
+   "weight": "43,195 lb",
+   "miles": 183,
+   "rate": 700,
+   "rpm": 3.83,
+   "notes": "183 miles",
    "tag": "Flatbed"
   },
   {
