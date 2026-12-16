@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 16 · 1:42 PM",
- "updated_iso": "2026-12-16T13:42:54-06:00",
+ "updated": "Wed, Dec 16 · 2:43 PM",
+ "updated_iso": "2026-12-16T14:43:09-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -47,22 +47,6 @@
    "tag": "Today"
   },
   {
-   "load": "125899",
-   "broker": "dana",
-   "date": "2026-12-16",
-   "when": "Wed 12/16",
-   "from": "Shakopee, MN",
-   "to": "Shawnee, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Bricks",
-   "weight": "44,800 lb",
-   "miles": 444,
-   "rate": 1300,
-   "rpm": 2.93,
-   "notes": "444 miles",
-   "tag": "Today"
-  },
-  {
    "load": "125904",
    "broker": "dana",
    "date": "2026-12-16",
@@ -95,19 +79,19 @@
    "tag": "Today"
   },
   {
-   "load": "125931",
+   "load": "125934",
    "broker": "dana",
    "date": "2026-12-16",
    "when": "Wed 12/16",
-   "from": "Shakopee, MN",
-   "to": "Shawnee, KS",
+   "from": "Kansas City, KS",
+   "to": "Beebe, AR",
    "equip": "Flatbed / stepdeck",
-   "freight": "Bricks",
-   "weight": "44,800 lb",
-   "miles": 444,
-   "rate": 1300,
-   "rpm": 2.93,
-   "notes": "444 miles",
+   "freight": "Steel - 50ft max",
+   "weight": "46,706 lb",
+   "miles": 373,
+   "rate": 1200,
+   "rpm": 3.22,
+   "notes": "373 miles",
    "tag": "Today"
   },
   {
@@ -125,6 +109,22 @@
    "rpm": 3.18,
    "notes": "881 miles · tarped",
    "tag": "Today"
+  },
+  {
+   "load": "125899",
+   "broker": "dana",
+   "date": "2026-12-17",
+   "when": "Thu 12/17",
+   "from": "Shakopee, MN",
+   "to": "Shawnee, KS",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Bricks",
+   "weight": "44,800 lb",
+   "miles": 444,
+   "rate": 1300,
+   "rpm": 2.93,
+   "notes": "444 miles",
+   "tag": "Flatbed"
   },
   {
    "load": "125918",
@@ -157,6 +157,54 @@
    "rpm": 9.46,
    "notes": "37 miles · same-day delivery",
    "tag": "Local"
+  },
+  {
+   "load": "125931",
+   "broker": "dana",
+   "date": "2026-12-17",
+   "when": "Thu 12/17",
+   "from": "Shakopee, MN",
+   "to": "Shawnee, KS",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Bricks",
+   "weight": "44,800 lb",
+   "miles": 444,
+   "rate": 1300,
+   "rpm": 2.93,
+   "notes": "444 miles",
+   "tag": "Flatbed"
+  },
+  {
+   "load": "125932",
+   "broker": "dana",
+   "date": "2026-12-17",
+   "when": "Thu 12/17",
+   "from": "Shawnee, KS",
+   "to": "Springfield, MO",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Bricks/ blocks",
+   "weight": "44,653 lb",
+   "miles": 198,
+   "rate": 800,
+   "rpm": 4.04,
+   "notes": "198 miles",
+   "tag": "Flatbed"
+  },
+  {
+   "load": "125933",
+   "broker": "dana",
+   "date": "2026-12-17",
+   "when": "Thu 12/17",
+   "from": "Pleasant Hill, MO",
+   "to": "Ottawa, KS",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Lumber",
+   "weight": "Call for weight",
+   "miles": 82,
+   "rate": 525,
+   "rpm": 6.4,
+   "notes": "82 miles",
+   "tag": "Flatbed"
   },
   {
    "load": "125909",
