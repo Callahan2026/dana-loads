@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 16 · 12:43 PM",
- "updated_iso": "2026-12-16T12:43:07-06:00",
+ "updated": "Wed, Dec 16 · 1:42 PM",
+ "updated_iso": "2026-12-16T13:42:54-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -51,15 +51,15 @@
    "broker": "dana",
    "date": "2026-12-16",
    "when": "Wed 12/16",
-   "from": "Lee's Summit, MO",
-   "to": "Bentonville, AR",
+   "from": "Shakopee, MN",
+   "to": "Shawnee, KS",
    "equip": "Flatbed / stepdeck",
-   "freight": "Cement/mortar mix",
-   "weight": "44,693 lb",
-   "miles": 202,
-   "rate": 725,
-   "rpm": 3.59,
-   "notes": "202 miles",
+   "freight": "Bricks",
+   "weight": "44,800 lb",
+   "miles": 444,
+   "rate": 1300,
+   "rpm": 2.93,
+   "notes": "444 miles",
    "tag": "Today"
   },
   {
@@ -95,6 +95,22 @@
    "tag": "Today"
   },
   {
+   "load": "125931",
+   "broker": "dana",
+   "date": "2026-12-16",
+   "when": "Wed 12/16",
+   "from": "Shakopee, MN",
+   "to": "Shawnee, KS",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Bricks",
+   "weight": "44,800 lb",
+   "miles": 444,
+   "rate": 1300,
+   "rpm": 2.93,
+   "notes": "444 miles",
+   "tag": "Today"
+  },
+  {
    "load": "125662",
    "broker": "cait",
    "date": "2026-12-16",
@@ -111,20 +127,36 @@
    "tag": "Today"
   },
   {
-   "load": "125898",
+   "load": "125918",
    "broker": "dana",
-   "date": "2026-12-18",
-   "when": "Fri 12/18",
+   "date": "2026-12-17",
+   "when": "Thu 12/17",
    "from": "Pleasant Hill, MO",
-   "to": "Columbia, MO",
+   "to": "Shawnee, KS",
    "equip": "Flatbed / stepdeck",
    "freight": "Lumber",
    "weight": "Call for weight",
-   "miles": 123,
-   "rate": 600,
-   "rpm": 4.88,
-   "notes": "123 miles",
-   "tag": "Flatbed"
+   "miles": 40,
+   "rate": 350,
+   "rpm": 8.75,
+   "notes": "40 miles · same-day delivery",
+   "tag": "Local"
+  },
+  {
+   "load": "125928",
+   "broker": "dana",
+   "date": "2026-12-17",
+   "when": "Thu 12/17",
+   "from": "Pleasant Hill, MO",
+   "to": "Kansas City, MO",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Lumber",
+   "weight": "Call for weight",
+   "miles": 37,
+   "rate": 350,
+   "rpm": 9.46,
+   "notes": "37 miles · same-day delivery",
+   "tag": "Local"
   },
   {
    "load": "125909",
@@ -157,22 +189,6 @@
    "rpm": 4.64,
    "notes": "388 miles · tarped",
    "tag": "Tarped"
-  },
-  {
-   "load": "125928",
-   "broker": "dana",
-   "date": "2026-12-18",
-   "when": "Fri 12/18",
-   "from": "Pleasant Hill, MO",
-   "to": "Kansas City, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Lumber",
-   "weight": "Call for weight",
-   "miles": 37,
-   "rate": 350,
-   "rpm": 9.46,
-   "notes": "37 miles · same-day delivery",
-   "tag": "Local"
   },
   {
    "load": "125683",
@@ -221,22 +237,6 @@
    "rpm": 3.83,
    "notes": "183 miles",
    "tag": "Flatbed"
-  },
-  {
-   "load": "125918",
-   "broker": "dana",
-   "date": "2026-12-22",
-   "when": "Tue 12/22",
-   "from": "Pleasant Hill, MO",
-   "to": "Shawnee, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Lumber",
-   "weight": "Call for weight",
-   "miles": 40,
-   "rate": 350,
-   "rpm": 8.75,
-   "notes": "40 miles · same-day delivery",
-   "tag": "Local"
   }
  ]
 }
