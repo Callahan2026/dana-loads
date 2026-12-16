@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 16 · 11:42 AM",
- "updated_iso": "2026-12-16T11:42:51-06:00",
+ "updated": "Wed, Dec 16 · 11:45 AM",
+ "updated_iso": "2026-12-16T11:45:28-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -156,22 +156,6 @@
    "rate": 1800,
    "rpm": 4.64,
    "notes": "388 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
-   "load": "125927",
-   "broker": "dana",
-   "date": "2026-12-18",
-   "when": "Fri 12/18",
-   "from": "Blytheville, AR",
-   "to": "Waterloo, IN",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Sheets",
-   "weight": "46,000 lb",
-   "miles": 560,
-   "rate": 101,
-   "rpm": 0.18,
-   "notes": "560 miles · tarped",
    "tag": "Tarped"
   },
   {
