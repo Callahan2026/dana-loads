@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 16 · 5:37 PM",
- "updated_iso": "2026-12-16T17:37:15-06:00",
+ "updated": "Wed, Dec 16 · 5:43 PM",
+ "updated_iso": "2026-12-16T17:43:11-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -150,7 +150,7 @@
    "from": "Shakopee, MN",
    "to": "Shawnee, KS",
    "equip": "Flatbed / stepdeck",
-   "freight": "Bricks -",
+   "freight": "Bricks",
    "weight": "44,800 lb",
    "miles": 444,
    "rate": 1300,
