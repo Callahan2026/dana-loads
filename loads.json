@@ -1,6 +1,6 @@
 {
-  "updated": "Thu, Dec 17 · 2:43 PM",
-  "updated_iso": "2026-12-17T14:43:00-06:00",
+  "updated": "Thu, Dec 17 · 2:49 PM",
+  "updated_iso": "2026-12-17T14:49:00-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -223,22 +223,6 @@
       "tag": "Flatbed"
     },
     {
-      "load": "125964",
-      "broker": "dana",
-      "date": "2026-12-18",
-      "when": "Fri 12/18",
-      "from": "Kansas City, KS",
-      "to": "Belton, MO",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Railroad ties",
-      "weight": "46,000 lb",
-      "miles": 21,
-      "rate": 450,
-      "rpm": 21.43,
-      "notes": "21 miles · same-day delivery",
-      "tag": "Local"
-    },
-    {
       "load": "125974",
       "broker": "dana",
       "date": "2026-12-18",
@@ -252,22 +236,6 @@
       "rate": 600,
       "rpm": 1.52,
       "notes": "395 miles",
-      "tag": "Flatbed"
-    },
-    {
-      "load": "125965",
-      "broker": "pam",
-      "date": "2026-12-18",
-      "when": "Fri 12/18",
-      "from": "Kansas City, KS",
-      "to": "West Des Moines, IA",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Lumber",
-      "weight": "47,045 lb",
-      "miles": 200,
-      "rate": 1000,
-      "rpm": 5.0,
-      "notes": "200 miles",
       "tag": "Flatbed"
     },
     {
