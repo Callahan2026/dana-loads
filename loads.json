@@ -1,6 +1,6 @@
 {
-  "updated": "Fri, Dec 18 · 1:42 PM",
-  "updated_iso": "2026-12-18T13:42:00-06:00",
+  "updated": "Fri, Dec 18 · 2:43 PM",
+  "updated_iso": "2026-12-18T14:43:43-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -159,6 +159,38 @@
       "tag": "Today"
     },
     {
+      "load": "125994",
+      "broker": "dana",
+      "date": "2026-12-18",
+      "when": "Fri 12/18",
+      "from": "Pleasant Hill, MO",
+      "to": "Manhattan, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Lumber",
+      "weight": "Call for weight",
+      "miles": 146,
+      "rate": 600,
+      "rpm": 4.11,
+      "notes": "146 miles",
+      "tag": "Today"
+    },
+    {
+      "load": "125985",
+      "broker": "cait",
+      "date": "2026-12-21",
+      "when": "Mon 12/21",
+      "from": "Chesterfield, MO",
+      "to": "Rich Hill, MO",
+      "equip": "Hot shot",
+      "freight": "Steel tubes - tarp required",
+      "weight": "5,741 lb",
+      "miles": 335,
+      "rate": 1100,
+      "rpm": 3.28,
+      "notes": "335 miles",
+      "tag": "Flatbed"
+    },
+    {
       "load": "125785",
       "broker": "dana",
       "date": "2026-12-21",
@@ -205,22 +237,6 @@
       "rpm": 9.46,
       "notes": "37 miles · same-day delivery",
       "tag": "Local"
-    },
-    {
-      "load": "125985",
-      "broker": "cait",
-      "date": "2026-12-21",
-      "when": "Mon 12/21",
-      "from": "Chesterfield, MO",
-      "to": "Rich Hill, MO",
-      "equip": "Hot shot",
-      "freight": "Steel tubes - tarp required",
-      "weight": "5,741 lb",
-      "miles": 335,
-      "rate": 1100,
-      "rpm": 3.28,
-      "notes": "335 miles",
-      "tag": "Flatbed"
     },
     {
       "load": "125935",
