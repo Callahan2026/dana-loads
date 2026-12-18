@@ -1,6 +1,6 @@
 {
-  "updated": "Fri, Dec 18 · 11:42 AM",
-  "updated_iso": "2026-12-18T11:42:57-06:00",
+  "updated": "Fri, Dec 18 · 12:42 PM",
+  "updated_iso": "2026-12-18T12:42:58-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -109,6 +109,22 @@
       "rpm": 9.46,
       "notes": "37 miles · same-day delivery",
       "tag": "Local"
+    },
+    {
+      "load": "125985",
+      "broker": "cait",
+      "date": "2026-12-21",
+      "when": "Mon 12/21",
+      "from": "Chesterfield, MO",
+      "to": "Sedalia, MO",
+      "equip": "Hot shot",
+      "freight": "Steel tubes - tarp required",
+      "weight": "5,741 lb",
+      "miles": 295,
+      "rate": null,
+      "rpm": null,
+      "notes": "295 miles",
+      "tag": "Flatbed"
     },
     {
       "load": "125935",
