@@ -1,6 +1,6 @@
 {
-  "updated": "Fri, Dec 18 · 8:44 AM",
-  "updated_iso": "2026-12-18T08:44:00-06:00",
+  "updated": "Fri, Dec 18 · 9:43 AM",
+  "updated_iso": "2026-12-18T09:43:00-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -30,22 +30,6 @@
     }
   },
   "loads": [
-    {
-      "load": "125928",
-      "broker": "dana",
-      "date": "2026-12-18",
-      "when": "Fri 12/18",
-      "from": "Pleasant Hill, MO",
-      "to": "Kansas City, MO",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Lumber",
-      "weight": "Call for weight",
-      "miles": 37,
-      "rate": 350,
-      "rpm": 9.46,
-      "notes": "37 miles · same-day delivery",
-      "tag": "Today"
-    },
     {
       "load": "125953",
       "broker": "dana",
@@ -79,54 +63,6 @@
       "tag": "Today"
     },
     {
-      "load": "125955",
-      "broker": "dana",
-      "date": "2026-12-18",
-      "when": "Fri 12/18",
-      "from": "Shawnee, KS",
-      "to": "Mcalester, OK",
-      "equip": "Flatbed 48'",
-      "freight": "Paving stones",
-      "weight": "45,480 lb",
-      "miles": 320,
-      "rate": 1100,
-      "rpm": 3.44,
-      "notes": "320 miles",
-      "tag": "Today"
-    },
-    {
-      "load": "125946",
-      "broker": "dana",
-      "date": "2026-12-19",
-      "when": "Sat 12/19",
-      "from": "Pleasant Hill, MO",
-      "to": "Topeka, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Lumber",
-      "weight": "Call for weight",
-      "miles": 93,
-      "rate": 500,
-      "rpm": 5.38,
-      "notes": "93 miles",
-      "tag": "Flatbed"
-    },
-    {
-      "load": "125947",
-      "broker": "dana",
-      "date": "2026-12-19",
-      "when": "Sat 12/19",
-      "from": "Pleasant Hill, MO",
-      "to": "Overland Park, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Lumber",
-      "weight": "Call for weight",
-      "miles": 36,
-      "rate": 350,
-      "rpm": 9.72,
-      "notes": "36 miles · same-day delivery",
-      "tag": "Local"
-    },
-    {
       "load": "125785",
       "broker": "dana",
       "date": "2026-12-21",
@@ -157,22 +93,6 @@
       "rpm": 3.56,
       "notes": "450 miles · tarped",
       "tag": "Tarped"
-    },
-    {
-      "load": "125982",
-      "broker": "dana",
-      "date": "2026-12-21",
-      "when": "Mon 12/21",
-      "from": "Osceola, AR",
-      "to": "Catoosa, OK",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "45,820 lb",
-      "miles": 434,
-      "rate": 1850,
-      "rpm": 4.26,
-      "notes": "434 miles",
-      "tag": "Flatbed"
     },
     {
       "load": "125935",
