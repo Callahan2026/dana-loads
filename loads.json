@@ -1,6 +1,6 @@
 {
-  "updated": "Fri, Dec 18 · 10:43 AM",
-  "updated_iso": "2026-12-18T10:43:24-06:00",
+  "updated": "Fri, Dec 18 · 11:42 AM",
+  "updated_iso": "2026-12-18T11:42:57-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -77,6 +77,38 @@
       "rpm": 4.88,
       "notes": "164 miles",
       "tag": "Flatbed"
+    },
+    {
+      "load": "125983",
+      "broker": "dana",
+      "date": "2026-12-21",
+      "when": "Mon 12/21",
+      "from": "Pleasant Hill, MO",
+      "to": "Kansas City, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Lumber",
+      "weight": "Call for weight",
+      "miles": 39,
+      "rate": 350,
+      "rpm": 8.97,
+      "notes": "39 miles · same-day delivery",
+      "tag": "Local"
+    },
+    {
+      "load": "125984",
+      "broker": "dana",
+      "date": "2026-12-21",
+      "when": "Mon 12/21",
+      "from": "Pleasant Hill, MO",
+      "to": "Roeland Park, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Lumber",
+      "weight": "Call for weight",
+      "miles": 37,
+      "rate": 350,
+      "rpm": 9.46,
+      "notes": "37 miles · same-day delivery",
+      "tag": "Local"
     },
     {
       "load": "125935",
