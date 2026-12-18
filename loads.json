@@ -1,6 +1,6 @@
 {
-  "updated": "Fri, Dec 18 · 4:47 PM",
-  "updated_iso": "2026-12-18T16:47:00-06:00",
+  "updated": "Fri, Dec 18 · 5:42 PM",
+  "updated_iso": "2026-12-18T17:42:00-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -253,6 +253,22 @@
       "rpm": 9.46,
       "notes": "37 miles · same-day delivery",
       "tag": "Local"
+    },
+    {
+      "load": "126003",
+      "broker": "dana",
+      "date": "2026-12-21",
+      "when": "Mon 12/21",
+      "from": "Kansas City, KS",
+      "to": "Norfolk, NE",
+      "equip": "Flatbed 53'",
+      "freight": "Steel",
+      "weight": "Call for weight",
+      "miles": 290,
+      "rate": 967.44,
+      "rpm": 3.34,
+      "notes": "290 miles",
+      "tag": "Flatbed"
     },
     {
       "load": "125935",
