@@ -223,22 +223,6 @@
    "tag": "Today"
   },
   {
-   "load": "126009",
-   "broker": "pam",
-   "date": "2026-12-22",
-   "when": "Tue 12/22",
-   "from": "Wentzville, MO",
-   "to": "Eau Claire, WI",
-   "equip": "Stepdeck",
-   "freight": "Skytrack 8042 tele handler",
-   "weight": "24,000 lb",
-   "miles": 500,
-   "rate": 2000,
-   "rpm": 4.0,
-   "notes": "500 miles",
-   "tag": "Today"
-  },
-  {
    "load": "126014",
    "broker": "dana",
    "date": "2026-12-23",
@@ -284,22 +268,6 @@
    "rate": 2200,
    "rpm": 4.68,
    "notes": "470 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
-   "load": "126059",
-   "broker": "dana",
-   "date": "2026-12-23",
-   "when": "Wed 12/23",
-   "from": "Blytheville, AR",
-   "to": "Topeka, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Sheets",
-   "weight": "Call for weight",
-   "miles": 516,
-   "rate": 2150,
-   "rpm": 4.17,
-   "notes": "516 miles · tarped",
    "tag": "Tarped"
   },
   {
