@@ -1,6 +1,6 @@
 {
- "updated": "Tue, Dec 22 · 2:42 PM",
- "updated_iso": "2026-12-22T14:42:48-06:00",
+ "updated": "Tue, Dec 22 · 5:41 PM",
+ "updated_iso": "2026-12-22T17:41:17-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -60,22 +60,6 @@
    "rate": 1200,
    "rpm": 3.4,
    "notes": "353 miles",
-   "tag": "Today"
-  },
-  {
-   "load": "126055",
-   "broker": "dana",
-   "date": "2026-12-22",
-   "when": "Tue 12/22",
-   "from": "Pleasant Hill, MO",
-   "to": "Shawnee, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Lumber",
-   "weight": "Call for weight",
-   "miles": 40,
-   "rate": 350,
-   "rpm": 8.75,
-   "notes": "40 miles · same-day delivery",
    "tag": "Today"
   },
   {
@@ -143,22 +127,6 @@
    "tag": "Tarped"
   },
   {
-   "load": "126065",
-   "broker": "dana",
-   "date": "2026-12-23",
-   "when": "Wed 12/23",
-   "from": "Pleasant Hill, MO",
-   "to": "Olathe, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Lumber",
-   "weight": "Call for weight",
-   "miles": 42,
-   "rate": 350,
-   "rpm": 8.33,
-   "notes": "42 miles · same-day delivery",
-   "tag": "Local"
-  },
-  {
    "load": "126069",
    "broker": "dana",
    "date": "2026-12-23",
@@ -191,22 +159,6 @@
    "tag": "Flatbed"
   },
   {
-   "load": "126073",
-   "broker": "dana",
-   "date": "2026-12-23",
-   "when": "Wed 12/23",
-   "from": "Osceola, AR",
-   "to": "Marshalltown, IA",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coils",
-   "weight": "37,148 lb",
-   "miles": 580,
-   "rate": 101,
-   "rpm": 0.17,
-   "notes": "580 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
    "load": "126050",
    "broker": "dana",
    "date": "2026-12-27",
@@ -237,6 +189,22 @@
    "rpm": 0.17,
    "notes": "596 miles · tarped",
    "tag": "Tarped"
+  },
+  {
+   "load": "126075",
+   "broker": "dana",
+   "date": "2026-12-28",
+   "when": "Mon 12/28",
+   "from": "Osceola, AR",
+   "to": "Portage, IN",
+   "equip": "Flatbed / stepdeck",
+   "freight": "(1) coil",
+   "weight": "40,950 lb",
+   "miles": 492,
+   "rate": 2100,
+   "rpm": 4.27,
+   "notes": "492 miles",
+   "tag": "Flatbed"
   },
   {
    "load": "126062",
