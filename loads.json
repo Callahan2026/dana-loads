@@ -1,6 +1,6 @@
 {
-  "updated": "Wed, Dec 23 · 1:43 PM",
-  "updated_iso": "2026-12-23T13:43:04-06:00",
+  "updated": "Wed, Dec 23 · 2:43 PM",
+  "updated_iso": "2026-12-23T14:43:00-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -63,22 +63,6 @@
       "tag": "Today"
     },
     {
-      "load": "126046",
-      "broker": "dana",
-      "date": "2026-12-23",
-      "when": "Wed 12/23",
-      "from": "Osceola, AR",
-      "to": "Terrell, TX",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "43,365 lb",
-      "miles": 470,
-      "rate": 2200,
-      "rpm": 4.68,
-      "notes": "470 miles · tarped",
-      "tag": "Today"
-    },
-    {
       "load": "126061",
       "broker": "dana",
       "date": "2026-12-23",
@@ -92,22 +76,6 @@
       "rate": 1100,
       "rpm": 3.82,
       "notes": "288 miles",
-      "tag": "Today"
-    },
-    {
-      "load": "126081",
-      "broker": "dana",
-      "date": "2026-12-23",
-      "when": "Wed 12/23",
-      "from": "Osceola, AR",
-      "to": "Muskogee, OK",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "44,860 lb",
-      "miles": 440,
-      "rate": 1825,
-      "rpm": 4.15,
-      "notes": "440 miles",
       "tag": "Today"
     },
     {
@@ -239,6 +207,22 @@
       "tag": "Local"
     },
     {
+      "load": "126046",
+      "broker": "dana",
+      "date": "2026-12-27",
+      "when": "Sun 12/27",
+      "from": "Osceola, AR",
+      "to": "Terrell, TX",
+      "equip": "Flatbed / stepdeck",
+      "freight": "(1) coil",
+      "weight": "43,365 lb",
+      "miles": 470,
+      "rate": 2150,
+      "rpm": 4.57,
+      "notes": "470 miles · tarped",
+      "tag": "Tarped"
+    },
+    {
       "load": "126050",
       "broker": "dana",
       "date": "2026-12-27",
@@ -285,22 +269,6 @@
       "rpm": 4.15,
       "notes": "440 miles",
       "tag": "Flatbed"
-    },
-    {
-      "load": "126096",
-      "broker": "dana",
-      "date": "2026-12-28",
-      "when": "Mon 12/28",
-      "from": "La Cygne, KS",
-      "to": "Farmington, NM",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Abrasive material",
-      "weight": "32,500 lb",
-      "miles": 913,
-      "rate": 1400,
-      "rpm": 1.53,
-      "notes": "913 miles · tarped",
-      "tag": "Tarped"
     },
     {
       "load": "126097",
@@ -381,6 +349,22 @@
       "rpm": 4.15,
       "notes": "241 miles",
       "tag": "Flatbed"
+    },
+    {
+      "load": "126096",
+      "broker": "dana",
+      "date": "2026-12-29",
+      "when": "Tue 12/29",
+      "from": "La Cygne, KS",
+      "to": "Farmington, NM",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Abrasive material",
+      "weight": "32,500 lb",
+      "miles": 913,
+      "rate": 3500,
+      "rpm": 3.83,
+      "notes": "913 miles · tarped",
+      "tag": "Tarped"
     },
     {
       "load": "126045",
