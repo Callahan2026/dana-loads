@@ -1,6 +1,6 @@
 {
-  "updated": "Wed, Dec 23 · 3:42 PM",
-  "updated_iso": "2026-12-23T15:42:50-06:00",
+  "updated": "Wed, Dec 23 · 4:42 PM",
+  "updated_iso": "2026-12-23T16:42:50-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -79,70 +79,6 @@
       "tag": "Today"
     },
     {
-      "load": "126085",
-      "broker": "dana",
-      "date": "2026-12-23",
-      "when": "Wed 12/23",
-      "from": "Osceola, AR",
-      "to": "Muskogee, OK",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "44,860 lb",
-      "miles": 440,
-      "rate": 1825,
-      "rpm": 4.15,
-      "notes": "440 miles",
-      "tag": "Today"
-    },
-    {
-      "load": "126087",
-      "broker": "dana",
-      "date": "2026-12-23",
-      "when": "Wed 12/23",
-      "from": "Osceola, AR",
-      "to": "Muskogee, OK",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "44,860 lb",
-      "miles": 440,
-      "rate": 1825,
-      "rpm": 4.15,
-      "notes": "440 miles",
-      "tag": "Today"
-    },
-    {
-      "load": "126089",
-      "broker": "dana",
-      "date": "2026-12-23",
-      "when": "Wed 12/23",
-      "from": "Osceola, AR",
-      "to": "Muskogee, OK",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "44,860 lb",
-      "miles": 440,
-      "rate": 1825,
-      "rpm": 4.15,
-      "notes": "440 miles",
-      "tag": "Today"
-    },
-    {
-      "load": "126091",
-      "broker": "dana",
-      "date": "2026-12-23",
-      "when": "Wed 12/23",
-      "from": "Osceola, AR",
-      "to": "Muskogee, OK",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "44,860 lb",
-      "miles": 440,
-      "rate": 1825,
-      "rpm": 4.15,
-      "notes": "440 miles",
-      "tag": "Today"
-    },
-    {
       "load": "126092",
       "broker": "dana",
       "date": "2026-12-23",
@@ -191,20 +127,20 @@
       "tag": "Tarped"
     },
     {
-      "load": "126080",
+      "load": "126091",
       "broker": "dana",
       "date": "2026-12-27",
       "when": "Sun 12/27",
       "from": "Osceola, AR",
-      "to": "Muskogee, OK",
+      "to": "Sawyer, MI",
       "equip": "Flatbed / stepdeck",
       "freight": "(1) coil",
-      "weight": "44,860 lb",
-      "miles": 440,
-      "rate": 1825,
-      "rpm": 4.15,
-      "notes": "440 miles",
-      "tag": "Flatbed"
+      "weight": "45,830 lb",
+      "miles": 532,
+      "rate": 2300,
+      "rpm": 4.32,
+      "notes": "532 miles · tarped",
+      "tag": "Tarped"
     },
     {
       "load": "126049",
