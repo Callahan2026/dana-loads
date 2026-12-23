@@ -1,6 +1,6 @@
 {
- "updated": "Tue, Dec 22 · 5:42 PM",
- "updated_iso": "2026-12-22T17:42:59-06:00",
+ "updated": "Wed, Dec 23 · 9:44 AM",
+ "updated_iso": "2026-12-23T09:44:05-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -33,8 +33,8 @@
   {
    "load": "125988",
    "broker": "dana",
-   "date": "2026-12-22",
-   "when": "Tue 12/22",
+   "date": "2026-12-23",
+   "when": "Wed 12/23",
    "from": "Shawnee, KS",
    "to": "Edmond, OK",
    "equip": "Flatbed 48'",
@@ -49,8 +49,8 @@
   {
    "load": "125990",
    "broker": "dana",
-   "date": "2026-12-22",
-   "when": "Tue 12/22",
+   "date": "2026-12-23",
+   "when": "Wed 12/23",
    "from": "Shawnee, KS",
    "to": "Yukon, OK",
    "equip": "Flatbed 48'",
@@ -61,54 +61,6 @@
    "rpm": 3.4,
    "notes": "353 miles",
    "tag": "Today"
-  },
-  {
-   "load": "126061",
-   "broker": "dana",
-   "date": "2026-12-22",
-   "when": "Tue 12/22",
-   "from": "Pleasant Hill, MO",
-   "to": "Lake View, IA",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Lumber",
-   "weight": "Call for weight",
-   "miles": 288,
-   "rate": 1100,
-   "rpm": 3.82,
-   "notes": "288 miles",
-   "tag": "Today"
-  },
-  {
-   "load": "126014",
-   "broker": "dana",
-   "date": "2026-12-23",
-   "when": "Wed 12/23",
-   "from": "Osceola, AR",
-   "to": "Butler, IN",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "46,450 lb",
-   "miles": 502,
-   "rate": 2100,
-   "rpm": 4.18,
-   "notes": "502 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
-   "load": "126030",
-   "broker": "dana",
-   "date": "2026-12-23",
-   "when": "Wed 12/23",
-   "from": "Osceola, AR",
-   "to": "Plainfield, IL",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(2) coils",
-   "weight": "35,140 lb",
-   "miles": 466,
-   "rate": 2000,
-   "rpm": 4.29,
-   "notes": "466 miles · tarped",
-   "tag": "Tarped"
   },
   {
    "load": "126046",
@@ -124,7 +76,23 @@
    "rate": 2200,
    "rpm": 4.68,
    "notes": "470 miles · tarped",
-   "tag": "Tarped"
+   "tag": "Today"
+  },
+  {
+   "load": "126061",
+   "broker": "dana",
+   "date": "2026-12-23",
+   "when": "Wed 12/23",
+   "from": "Pleasant Hill, MO",
+   "to": "Lake View, IA",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Lumber",
+   "weight": "Call for weight",
+   "miles": 288,
+   "rate": 1100,
+   "rpm": 3.82,
+   "notes": "288 miles",
+   "tag": "Today"
   },
   {
    "load": "126069",
@@ -137,10 +105,10 @@
    "freight": "(1) coil",
    "weight": "46,170 lb",
    "miles": 508,
-   "rate": 2500,
-   "rpm": 4.92,
+   "rate": 2350,
+   "rpm": 4.63,
    "notes": "508 miles",
-   "tag": "Flatbed"
+   "tag": "Today"
   },
   {
    "load": "126070",
@@ -153,10 +121,10 @@
    "freight": "(1) coil",
    "weight": "46,470 lb",
    "miles": 508,
-   "rate": 2500,
-   "rpm": 4.92,
+   "rate": 2350,
+   "rpm": 4.63,
    "notes": "508 miles",
-   "tag": "Flatbed"
+   "tag": "Today"
   },
   {
    "load": "126050",
@@ -172,6 +140,22 @@
    "rate": 2150,
    "rpm": 4.13,
    "notes": "521 miles · tarped",
+   "tag": "Tarped"
+  },
+  {
+   "load": "126014",
+   "broker": "dana",
+   "date": "2026-12-28",
+   "when": "Mon 12/28",
+   "from": "Osceola, AR",
+   "to": "Butler, IN",
+   "equip": "Flatbed / stepdeck",
+   "freight": "(1) coil",
+   "weight": "46,450 lb",
+   "miles": 502,
+   "rate": 2150,
+   "rpm": 4.28,
+   "notes": "502 miles · tarped",
    "tag": "Tarped"
   },
   {
@@ -191,7 +175,7 @@
    "tag": "Tarped"
   },
   {
-   "load": "126075",
+   "load": "126078",
    "broker": "dana",
    "date": "2026-12-28",
    "when": "Mon 12/28",
@@ -199,7 +183,7 @@
    "to": "Portage, IN",
    "equip": "Flatbed / stepdeck",
    "freight": "(1) coil",
-   "weight": "40,950 lb",
+   "weight": "39,420 lb",
    "miles": 492,
    "rate": 2100,
    "rpm": 4.27,
@@ -221,22 +205,6 @@
    "rpm": 4.15,
    "notes": "241 miles",
    "tag": "Flatbed"
-  },
-  {
-   "load": "126042",
-   "broker": "dana",
-   "date": "2026-12-29",
-   "when": "Tue 12/29",
-   "from": "Portage, IN",
-   "to": "Batesville, AR",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Sheets",
-   "weight": "47,999 lb",
-   "miles": 566,
-   "rate": 1800,
-   "rpm": 3.18,
-   "notes": "566 miles · tarped",
-   "tag": "Tarped"
   },
   {
    "load": "126045",
