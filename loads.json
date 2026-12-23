@@ -1,6 +1,6 @@
 {
-  "updated": "Wed, Dec 23 · 11:43 AM",
-  "updated_iso": "2026-12-23T11:43:05-06:00",
+  "updated": "Wed, Dec 23 · 12:42 PM",
+  "updated_iso": "2026-12-23T12:42:50-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -271,22 +271,6 @@
       "tag": "Tarped"
     },
     {
-      "load": "126078",
-      "broker": "dana",
-      "date": "2026-12-28",
-      "when": "Mon 12/28",
-      "from": "Osceola, AR",
-      "to": "Portage, IN",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "39,420 lb",
-      "miles": 492,
-      "rate": 2100,
-      "rpm": 4.27,
-      "notes": "492 miles",
-      "tag": "Flatbed"
-    },
-    {
       "load": "126080",
       "broker": "dana",
       "date": "2026-12-28",
@@ -301,6 +285,22 @@
       "rpm": 4.15,
       "notes": "440 miles",
       "tag": "Flatbed"
+    },
+    {
+      "load": "126096",
+      "broker": "dana",
+      "date": "2026-12-28",
+      "when": "Mon 12/28",
+      "from": "La Cygne, KS",
+      "to": "Magnolia, AR",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Abrasive material",
+      "weight": "32,500 lb",
+      "miles": 446,
+      "rate": 1400,
+      "rpm": 3.14,
+      "notes": "446 miles · tarped",
+      "tag": "Tarped"
     },
     {
       "load": "126062",
