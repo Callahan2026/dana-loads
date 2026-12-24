@@ -1,6 +1,6 @@
 {
-  "updated": "Wed, Dec 23 · 5:45 PM",
-  "updated_iso": "2026-12-23T17:45:00-06:00",
+  "updated": "Thu, Dec 24 · 10:44 AM",
+  "updated_iso": "2026-12-24T10:44:22-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -33,8 +33,8 @@
     {
       "load": "125988",
       "broker": "dana",
-      "date": "2026-12-23",
-      "when": "Wed 12/23",
+      "date": "2026-12-24",
+      "when": "Thu 12/24",
       "from": "Shawnee, KS",
       "to": "Edmond, OK",
       "equip": "Flatbed 48'",
@@ -49,8 +49,8 @@
     {
       "load": "125990",
       "broker": "dana",
-      "date": "2026-12-23",
-      "when": "Wed 12/23",
+      "date": "2026-12-24",
+      "when": "Thu 12/24",
       "from": "Shawnee, KS",
       "to": "Yukon, OK",
       "equip": "Flatbed 48'",
@@ -65,8 +65,8 @@
     {
       "load": "126061",
       "broker": "dana",
-      "date": "2026-12-23",
-      "when": "Wed 12/23",
+      "date": "2026-12-24",
+      "when": "Thu 12/24",
       "from": "Pleasant Hill, MO",
       "to": "Lake View, IA",
       "equip": "Flatbed / stepdeck",
@@ -81,8 +81,8 @@
     {
       "load": "126092",
       "broker": "dana",
-      "date": "2026-12-23",
-      "when": "Wed 12/23",
+      "date": "2026-12-24",
+      "when": "Thu 12/24",
       "from": "Osceola, AR",
       "to": "Muskogee, OK",
       "equip": "Flatbed / stepdeck",
@@ -108,7 +108,7 @@
       "rate": null,
       "rpm": null,
       "notes": "37 miles · same-day delivery",
-      "tag": "Local"
+      "tag": "Today"
     },
     {
       "load": "126050",
