@@ -1,6 +1,6 @@
 {
-  "updated": "Thu, Dec 24 · 10:44 AM",
-  "updated_iso": "2026-12-24T10:44:22-06:00",
+  "updated": "Thu, Dec 24 · 11:42 AM",
+  "updated_iso": "2026-12-24T11:42:56-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -79,22 +79,6 @@
       "tag": "Today"
     },
     {
-      "load": "126092",
-      "broker": "dana",
-      "date": "2026-12-24",
-      "when": "Thu 12/24",
-      "from": "Osceola, AR",
-      "to": "Muskogee, OK",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "44,860 lb",
-      "miles": 440,
-      "rate": 1825,
-      "rpm": 4.15,
-      "notes": "440 miles",
-      "tag": "Today"
-    },
-    {
       "load": "126094",
       "broker": "dana",
       "date": "2026-12-24",
@@ -141,6 +125,22 @@
       "rpm": 0.17,
       "notes": "596 miles · tarped",
       "tag": "Tarped"
+    },
+    {
+      "load": "126092",
+      "broker": "dana",
+      "date": "2026-12-28",
+      "when": "Mon 12/28",
+      "from": "North Bend, NE",
+      "to": "Muskogee, OK",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Salt",
+      "weight": "Call for weight",
+      "miles": 440,
+      "rate": 1825,
+      "rpm": 4.15,
+      "notes": "440 miles",
+      "tag": "Flatbed"
     },
     {
       "load": "126099",
