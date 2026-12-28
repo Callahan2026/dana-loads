@@ -1,6 +1,6 @@
 {
-  "updated": "Mon, Dec 28 · 8:44 AM",
-  "updated_iso": "2026-12-28T08:44:49-06:00",
+  "updated": "Mon, Dec 28 · 9:43 AM",
+  "updated_iso": "2026-12-28T09:43:19-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -108,38 +108,6 @@
       "rate": null,
       "rpm": null,
       "notes": "37 miles · same-day delivery",
-      "tag": "Today"
-    },
-    {
-      "load": "126099",
-      "broker": "dana",
-      "date": "2026-12-28",
-      "when": "Mon 12/28",
-      "from": "Pleasant Hill, MO",
-      "to": "Kansas City, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Lumber",
-      "weight": "Call for weight",
-      "miles": 39,
-      "rate": null,
-      "rpm": null,
-      "notes": "39 miles · same-day delivery",
-      "tag": "Today"
-    },
-    {
-      "load": "126100",
-      "broker": "dana",
-      "date": "2026-12-28",
-      "when": "Mon 12/28",
-      "from": "Pleasant Hill, MO",
-      "to": "Kansas City, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Lumber",
-      "weight": "Call for weight",
-      "miles": 39,
-      "rate": null,
-      "rpm": null,
-      "notes": "39 miles · same-day delivery",
       "tag": "Today"
     },
     {
@@ -300,6 +268,38 @@
       "rate": 850,
       "rpm": 4.15,
       "notes": "205 miles",
+      "tag": "Today"
+    },
+    {
+      "load": "126114",
+      "broker": "dana",
+      "date": "2026-12-28",
+      "when": "Mon 12/28",
+      "from": "Cedar Hill, TX",
+      "to": "Jay, OK",
+      "equip": "Flatbed 48'",
+      "freight": "40' beams",
+      "weight": "Call for weight",
+      "miles": 340,
+      "rate": 1100,
+      "rpm": 3.24,
+      "notes": "340 miles",
+      "tag": "Today"
+    },
+    {
+      "load": "126117",
+      "broker": "dana",
+      "date": "2026-12-28",
+      "when": "Mon 12/28",
+      "from": "Portage, IN",
+      "to": "Mt Olive, IL",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Sheets",
+      "weight": "Call for weight",
+      "miles": 263,
+      "rate": 1200,
+      "rpm": 4.56,
+      "notes": "263 miles · tarped",
       "tag": "Today"
     },
     {
