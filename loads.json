@@ -1,6 +1,6 @@
 {
-  "updated": "Mon, Dec 28 · 8:42 AM",
-  "updated_iso": "2026-12-28T08:42:45-06:00",
+  "updated": "Mon, Dec 28 · 8:44 AM",
+  "updated_iso": "2026-12-28T08:44:49-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -300,22 +300,6 @@
       "rate": 850,
       "rpm": 4.15,
       "notes": "205 miles",
-      "tag": "Today"
-    },
-    {
-      "load": "126113",
-      "broker": "dana",
-      "date": "2026-12-28",
-      "when": "Mon 12/28",
-      "from": "West Des Moines, IA",
-      "to": "Overland Park, KS",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Bricks/blocks",
-      "weight": "Call for weight",
-      "miles": 195,
-      "rate": 700,
-      "rpm": 3.59,
-      "notes": "195 miles",
       "tag": "Today"
     },
     {
