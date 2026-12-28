@@ -1,6 +1,6 @@
 {
-  "updated": "Mon, Dec 28 · 9:43 AM",
-  "updated_iso": "2026-12-28T09:43:19-06:00",
+  "updated": "Mon, Dec 28 · 10:42 AM",
+  "updated_iso": "2026-12-28T10:42:52-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -31,22 +31,6 @@
   },
   "loads": [
     {
-      "load": "125988",
-      "broker": "dana",
-      "date": "2026-12-28",
-      "when": "Mon 12/28",
-      "from": "Shawnee, KS",
-      "to": "Edmond, OK",
-      "equip": "Flatbed 48'",
-      "freight": "Paving stones",
-      "weight": "45,295 lb",
-      "miles": 327,
-      "rate": 1200,
-      "rpm": 3.67,
-      "notes": "327 miles",
-      "tag": "Today"
-    },
-    {
       "load": "125990",
       "broker": "dana",
       "date": "2026-12-28",
@@ -76,22 +60,6 @@
       "rate": 101,
       "rpm": 0.17,
       "notes": "596 miles · tarped",
-      "tag": "Today"
-    },
-    {
-      "load": "126092",
-      "broker": "dana",
-      "date": "2026-12-28",
-      "when": "Mon 12/28",
-      "from": "Osceola, AR",
-      "to": "Muskogee, OK",
-      "equip": "Flatbed / stepdeck",
-      "freight": "(1) coil",
-      "weight": "44,860 lb",
-      "miles": 440,
-      "rate": 1825,
-      "rpm": 4.15,
-      "notes": "440 miles",
       "tag": "Today"
     },
     {
@@ -271,38 +239,6 @@
       "tag": "Today"
     },
     {
-      "load": "126114",
-      "broker": "dana",
-      "date": "2026-12-28",
-      "when": "Mon 12/28",
-      "from": "Cedar Hill, TX",
-      "to": "Jay, OK",
-      "equip": "Flatbed 48'",
-      "freight": "40' beams",
-      "weight": "Call for weight",
-      "miles": 340,
-      "rate": 1100,
-      "rpm": 3.24,
-      "notes": "340 miles",
-      "tag": "Today"
-    },
-    {
-      "load": "126117",
-      "broker": "dana",
-      "date": "2026-12-28",
-      "when": "Mon 12/28",
-      "from": "Portage, IN",
-      "to": "Mt Olive, IL",
-      "equip": "Flatbed / stepdeck",
-      "freight": "Sheets",
-      "weight": "Call for weight",
-      "miles": 263,
-      "rate": 1200,
-      "rpm": 4.56,
-      "notes": "263 miles · tarped",
-      "tag": "Today"
-    },
-    {
       "load": "126101",
       "broker": "cait",
       "date": "2026-12-28",
@@ -333,6 +269,22 @@
       "rpm": 3.41,
       "notes": "881 miles · tarped",
       "tag": "Today"
+    },
+    {
+      "load": "126117",
+      "broker": "dana",
+      "date": "2026-12-29",
+      "when": "Tue 12/29",
+      "from": "Portage, IN",
+      "to": "Springfield, MO",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Sheets",
+      "weight": "Call for weight",
+      "miles": 525,
+      "rate": 2000,
+      "rpm": 3.81,
+      "notes": "525 miles · tarped",
+      "tag": "Tarped"
     },
     {
       "load": "126045",
