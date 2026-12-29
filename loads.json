@@ -1,6 +1,6 @@
 {
- "updated": "Tue, Dec 29 · 1:43 PM",
- "updated_iso": "2026-12-29T13:43:13-06:00",
+ "updated": "Tue, Dec 29 · 2:43 PM",
+ "updated_iso": "2026-12-29T14:43:00-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -30,22 +30,6 @@
   }
  },
  "loads": [
-  {
-   "load": "126105",
-   "broker": "dana",
-   "date": "2026-12-29",
-   "when": "Tue 12/29",
-   "from": "North Bend, NE",
-   "to": "Kansas City, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Salt",
-   "weight": "Call for weight",
-   "miles": 205,
-   "rate": 850,
-   "rpm": 4.15,
-   "notes": "205 miles",
-   "tag": "Today"
-  },
   {
    "load": "126106",
    "broker": "dana",
@@ -175,22 +159,6 @@
    "tag": "Today"
   },
   {
-   "load": "126152",
-   "broker": "dana",
-   "date": "2026-12-29",
-   "when": "Tue 12/29",
-   "from": "Pleasant Hill, MO",
-   "to": "Warsaw, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Lumber",
-   "weight": "Call for weight",
-   "miles": 80,
-   "rate": 350,
-   "rpm": 4.38,
-   "notes": "80 miles",
-   "tag": "Today"
-  },
-  {
    "load": "126101",
    "broker": "cait",
    "date": "2026-12-29",
@@ -220,22 +188,6 @@
    "rate": 3000,
    "rpm": 3.41,
    "notes": "881 miles · tarped",
-   "tag": "Today"
-  },
-  {
-   "load": "126166",
-   "broker": "cait",
-   "date": "2026-12-29",
-   "when": "Tue 12/29",
-   "from": "Concordia, KS",
-   "to": "Midland, TX",
-   "equip": "Flatbed 53'",
-   "freight": "Cover plates - 12 and hardware",
-   "weight": "43,000 lb",
-   "miles": 730,
-   "rate": 3500,
-   "rpm": 4.79,
-   "notes": "730 miles",
    "tag": "Today"
   },
   {
@@ -364,22 +316,6 @@
    "rate": 2400,
    "rpm": 4.65,
    "notes": "516 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
-   "load": "126150",
-   "broker": "dana",
-   "date": "2026-12-30",
-   "when": "Wed 12/30",
-   "from": "Osceola, AR",
-   "to": "Minster, OH",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "30,719 lb",
-   "miles": 525,
-   "rate": 2300,
-   "rpm": 4.38,
-   "notes": "525 miles · tarped",
    "tag": "Tarped"
   },
   {
