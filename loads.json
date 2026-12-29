@@ -1,6 +1,6 @@
 {
-  "updated": "Tue, Dec 29 · 10:43 AM",
-  "updated_iso": "2026-12-29T10:43:44-06:00",
+  "updated": "Tue, Dec 29 · 11:43 AM",
+  "updated_iso": "2026-12-29T11:43:27-06:00",
   "brokers": {
     "dana": {
       "name": "Dana Mazor",
@@ -166,7 +166,7 @@
       "from": "La Cygne, KS",
       "to": "Big Lake, TX",
       "equip": "Flatbed / stepdeck",
-      "freight": "Abrasive material",
+      "freight": "Abrasive material -",
       "weight": "46,500 lb",
       "miles": 747,
       "rate": 2500,
@@ -188,6 +188,38 @@
       "rate": 350,
       "rpm": 4.38,
       "notes": "80 miles",
+      "tag": "Today"
+    },
+    {
+      "load": "126163",
+      "broker": "dana",
+      "date": "2026-12-29",
+      "when": "Tue 12/29",
+      "from": "Memphis, TN",
+      "to": "Parsons, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Sheets",
+      "weight": "45,000 lb",
+      "miles": 398,
+      "rate": 2100,
+      "rpm": 5.28,
+      "notes": "398 miles · tarped",
+      "tag": "Today"
+    },
+    {
+      "load": "126164",
+      "broker": "dana",
+      "date": "2026-12-29",
+      "when": "Tue 12/29",
+      "from": "Memphis, TN",
+      "to": "Parsons, KS",
+      "equip": "Flatbed / stepdeck",
+      "freight": "Sheets",
+      "weight": "45,000 lb",
+      "miles": 398,
+      "rate": 2100,
+      "rpm": 5.28,
+      "notes": "398 miles · tarped",
       "tag": "Today"
     },
     {
@@ -342,7 +374,7 @@
       "from": "La Cygne, KS",
       "to": "Big Lake, TX",
       "equip": "Flatbed / stepdeck",
-      "freight": "Abrasive material",
+      "freight": "Abrasive material -",
       "weight": "46,500 lb",
       "miles": 747,
       "rate": 2500,
@@ -393,8 +425,8 @@
       "freight": "(1) coil",
       "weight": "37,329 lb",
       "miles": 516,
-      "rate": 2500,
-      "rpm": 4.84,
+      "rate": 2400,
+      "rpm": 4.65,
       "notes": "516 miles · tarped",
       "tag": "Tarped"
     },
