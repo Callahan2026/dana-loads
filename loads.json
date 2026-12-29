@@ -1,6 +1,6 @@
 {
- "updated": "Tue, Dec 29 · 3:42 PM",
- "updated_iso": "2026-12-29T15:42:00-06:00",
+ "updated": "Tue, Dec 29 · 4:43 PM",
+ "updated_iso": "2026-12-29T16:43:00-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -303,22 +303,6 @@
    "tag": "Tarped"
   },
   {
-   "load": "126150",
-   "broker": "dana",
-   "date": "2026-12-30",
-   "when": "Wed 12/30",
-   "from": "Osceola, AR",
-   "to": "Minster, OH",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "30,719 lb",
-   "miles": 525,
-   "rate": 2350,
-   "rpm": 4.48,
-   "notes": "525 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
    "load": "126159",
    "broker": "dana",
    "date": "2026-12-30",
@@ -380,38 +364,6 @@
    "rate": 1400,
    "rpm": 5.38,
    "notes": "260 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
-   "load": "126153",
-   "broker": "dana",
-   "date": "2027-01-04",
-   "when": "Mon 1/4",
-   "from": "Portage, IN",
-   "to": "Batesville, AR",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Sheets",
-   "weight": "47,999 lb",
-   "miles": 566,
-   "rate": 1800,
-   "rpm": 3.18,
-   "notes": "566 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
-   "load": "126154",
-   "broker": "dana",
-   "date": "2027-01-04",
-   "when": "Mon 1/4",
-   "from": "Portage, IN",
-   "to": "Batesville, AR",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Sheets",
-   "weight": "47,999 lb",
-   "miles": 566,
-   "rate": 1800,
-   "rpm": 3.18,
-   "notes": "566 miles · tarped",
    "tag": "Tarped"
   },
   {
