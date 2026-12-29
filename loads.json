@@ -1,6 +1,6 @@
 {
- "updated": "Tue, Dec 29 · 2:43 PM",
- "updated_iso": "2026-12-29T14:43:00-06:00",
+ "updated": "Tue, Dec 29 · 3:42 PM",
+ "updated_iso": "2026-12-29T15:42:00-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -30,6 +30,38 @@
   }
  },
  "loads": [
+  {
+   "load": "126101",
+   "broker": "cait",
+   "date": "2026-12-29",
+   "when": "Tue 12/29",
+   "from": "Gibraltar, MI",
+   "to": "Hastings, NE",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Coils - 2",
+   "weight": "36,700 lb",
+   "miles": 881,
+   "rate": 3000,
+   "rpm": 3.41,
+   "notes": "881 miles · tarped",
+   "tag": "Today"
+  },
+  {
+   "load": "126102",
+   "broker": "cait",
+   "date": "2026-12-29",
+   "when": "Tue 12/29",
+   "from": "Gibraltar, MI",
+   "to": "Hastings, NE",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Coils - 2",
+   "weight": "36,340 lb",
+   "miles": 881,
+   "rate": 3000,
+   "rpm": 3.41,
+   "notes": "881 miles · tarped",
+   "tag": "Today"
+  },
   {
    "load": "126106",
    "broker": "dana",
@@ -159,38 +191,6 @@
    "tag": "Today"
   },
   {
-   "load": "126101",
-   "broker": "cait",
-   "date": "2026-12-29",
-   "when": "Tue 12/29",
-   "from": "Gibraltar, MI",
-   "to": "Hastings, NE",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Coils - 2",
-   "weight": "36,700 lb",
-   "miles": 881,
-   "rate": 3000,
-   "rpm": 3.41,
-   "notes": "881 miles · tarped",
-   "tag": "Today"
-  },
-  {
-   "load": "126102",
-   "broker": "cait",
-   "date": "2026-12-29",
-   "when": "Tue 12/29",
-   "from": "Gibraltar, MI",
-   "to": "Hastings, NE",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Coils - 2",
-   "weight": "36,340 lb",
-   "miles": 881,
-   "rate": 3000,
-   "rpm": 3.41,
-   "notes": "881 miles · tarped",
-   "tag": "Today"
-  },
-  {
    "load": "126121",
    "broker": "dana",
    "date": "2026-12-30",
@@ -237,22 +237,6 @@
    "rpm": 3.66,
    "notes": "655 miles · tarped",
    "tag": "Tarped"
-  },
-  {
-   "load": "126134",
-   "broker": "dana",
-   "date": "2026-12-30",
-   "when": "Wed 12/30",
-   "from": "Osceola, AR",
-   "to": "Muskogee, OK",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "44,820 lb",
-   "miles": 440,
-   "rate": 1825,
-   "rpm": 4.15,
-   "notes": "440 miles",
-   "tag": "Flatbed"
   },
   {
    "load": "126135",
@@ -316,6 +300,22 @@
    "rate": 2400,
    "rpm": 4.65,
    "notes": "516 miles · tarped",
+   "tag": "Tarped"
+  },
+  {
+   "load": "126150",
+   "broker": "dana",
+   "date": "2026-12-30",
+   "when": "Wed 12/30",
+   "from": "Osceola, AR",
+   "to": "Minster, OH",
+   "equip": "Flatbed / stepdeck",
+   "freight": "(1) coil",
+   "weight": "30,719 lb",
+   "miles": 525,
+   "rate": 2350,
+   "rpm": 4.48,
+   "notes": "525 miles · tarped",
    "tag": "Tarped"
   },
   {
@@ -499,6 +499,22 @@
    "broker": "dana",
    "date": "2027-01-05",
    "when": "Tue 1/5",
+   "from": "Memphis, TN",
+   "to": "Paola, KS",
+   "equip": "Flatbed",
+   "freight": "Sheets",
+   "weight": "46,000 lb",
+   "miles": 445,
+   "rate": 2200,
+   "rpm": 4.94,
+   "notes": "445 miles · tarped",
+   "tag": "Tarped"
+  },
+  {
+   "load": "126171",
+   "broker": "dana",
+   "date": "2027-01-06",
+   "when": "Wed 1/6",
    "from": "Memphis, TN",
    "to": "Paola, KS",
    "equip": "Flatbed",
