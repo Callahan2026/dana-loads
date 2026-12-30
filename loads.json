@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 30 · 3:43 PM",
- "updated_iso": "2026-12-30T15:43:00-06:00",
+ "updated": "Wed, Dec 30 · 4:42 PM",
+ "updated_iso": "2026-12-30T16:42:57-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -159,22 +159,6 @@
    "tag": "Today"
   },
   {
-   "load": "126188",
-   "broker": "dana",
-   "date": "2027-01-03",
-   "when": "Sun 1/3",
-   "from": "Osceola, AR",
-   "to": "Sawyer, MI",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "46,244 lb",
-   "miles": 694,
-   "rate": 2300,
-   "rpm": 3.31,
-   "notes": "694 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
    "load": "126045",
    "broker": "dana",
    "date": "2027-01-04",
@@ -269,54 +253,6 @@
    "rpm": 2.51,
    "notes": "558 miles",
    "tag": "Flatbed"
-  },
-  {
-   "load": "126184",
-   "broker": "dana",
-   "date": "2027-01-04",
-   "when": "Mon 1/4",
-   "from": "Portage, IN",
-   "to": "Springfield, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Sheets",
-   "weight": "Call for weight",
-   "miles": 525,
-   "rate": 2000,
-   "rpm": 3.81,
-   "notes": "525 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
-   "load": "126185",
-   "broker": "dana",
-   "date": "2027-01-04",
-   "when": "Mon 1/4",
-   "from": "Osceola, AR",
-   "to": "Springfield, MO",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Sheets",
-   "weight": "Call for weight",
-   "miles": 245,
-   "rate": 2000,
-   "rpm": 8.16,
-   "notes": "245 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
-   "load": "126189",
-   "broker": "dana",
-   "date": "2027-01-04",
-   "when": "Mon 1/4",
-   "from": "Osceola, AR",
-   "to": "Sawyer, MI",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "46,156 lb",
-   "miles": 694,
-   "rate": 2300,
-   "rpm": 3.31,
-   "notes": "694 miles · tarped",
-   "tag": "Tarped"
   },
   {
    "load": "126190",
@@ -429,6 +365,22 @@
    "rpm": 6.85,
    "notes": "730 miles",
    "tag": "Flatbed"
+  },
+  {
+   "load": "126196",
+   "broker": "dana",
+   "date": "2027-01-06",
+   "when": "Wed 1/6",
+   "from": "Osceola, AR",
+   "to": "Springfield, MO",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Sheets",
+   "weight": "Call for weight",
+   "miles": 245,
+   "rate": 1400,
+   "rpm": 5.71,
+   "notes": "245 miles · tarped",
+   "tag": "Tarped"
   },
   {
    "load": "126186",
