@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 30 · 4:42 PM",
- "updated_iso": "2026-12-30T16:42:57-06:00",
+ "updated": "Wed, Dec 30 · 5:43 PM",
+ "updated_iso": "2026-12-30T17:43:00-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -253,22 +253,6 @@
    "rpm": 2.51,
    "notes": "558 miles",
    "tag": "Flatbed"
-  },
-  {
-   "load": "126190",
-   "broker": "dana",
-   "date": "2027-01-04",
-   "when": "Mon 1/4",
-   "from": "Osceola, AR",
-   "to": "Sawyer, MI",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "46,227 lb",
-   "miles": 694,
-   "rate": 2300,
-   "rpm": 3.31,
-   "notes": "694 miles · tarped",
-   "tag": "Tarped"
   },
   {
    "load": "126191",
