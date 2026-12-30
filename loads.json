@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 30 · 10:44 AM",
- "updated_iso": "2026-12-30T10:44:33-06:00",
+ "updated": "Wed, Dec 30 · 11:43 AM",
+ "updated_iso": "2026-12-30T11:43:01-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -30,22 +30,6 @@
   }
  },
  "loads": [
-  {
-   "load": "126109",
-   "broker": "dana",
-   "date": "2026-12-30",
-   "when": "Wed 12/30",
-   "from": "North Bend, NE",
-   "to": "Kansas City, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Salt",
-   "weight": "Call for weight",
-   "miles": 205,
-   "rate": 850,
-   "rpm": 4.15,
-   "notes": "205 miles",
-   "tag": "Today"
-  },
   {
    "load": "126110",
    "broker": "dana",
@@ -92,22 +76,6 @@
    "rate": 850,
    "rpm": 4.15,
    "notes": "205 miles",
-   "tag": "Today"
-  },
-  {
-   "load": "126124",
-   "broker": "dana",
-   "date": "2026-12-30",
-   "when": "Wed 12/30",
-   "from": "Osceola, AR",
-   "to": "Brookfield, OH",
-   "equip": "Flatbed / stepdeck",
-   "freight": "(1) coil",
-   "weight": "45,350 lb",
-   "miles": 759,
-   "rate": 2800,
-   "rpm": 3.69,
-   "notes": "759 miles",
    "tag": "Today"
   },
   {
@@ -212,14 +180,14 @@
    "date": "2026-12-30",
    "when": "Wed 12/30",
    "from": "Liberty, TX",
-   "to": "Nocona, TX",
+   "to": "Temple, TX",
    "equip": "Flatbed / stepdeck",
    "freight": "Pipe - needs stakes",
    "weight": "Call for weight",
-   "miles": 357,
+   "miles": 192,
    "rate": null,
    "rpm": null,
-   "notes": "357 miles",
+   "notes": "192 miles",
    "tag": "Today"
   },
   {
@@ -303,22 +271,6 @@
    "tag": "Tarped"
   },
   {
-   "load": "126127",
-   "broker": "dana",
-   "date": "2027-01-04",
-   "when": "Mon 1/4",
-   "from": "Bedford, OH",
-   "to": "Jackson, TN",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Sheets / 1 coil",
-   "weight": "Call for weight",
-   "miles": 655,
-   "rate": 2400,
-   "rpm": 3.66,
-   "notes": "655 miles · tarped",
-   "tag": "Tarped"
-  },
-  {
    "load": "126155",
    "broker": "dana",
    "date": "2027-01-04",
@@ -381,6 +333,22 @@
    "rpm": 3.7,
    "notes": "405 miles · tarped",
    "tag": "Tarped"
+  },
+  {
+   "load": "126183",
+   "broker": "dana",
+   "date": "2027-01-04",
+   "when": "Mon 1/4",
+   "from": "Shakopee, MN",
+   "to": "St Louis, MO",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Pavers",
+   "weight": "47,346 lb",
+   "miles": 558,
+   "rate": null,
+   "rpm": null,
+   "notes": "558 miles",
+   "tag": "Flatbed"
   },
   {
    "load": "126143",
