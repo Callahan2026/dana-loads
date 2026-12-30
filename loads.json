@@ -1,6 +1,6 @@
 {
- "updated": "Wed, Dec 30 · 12:43 PM",
- "updated_iso": "2026-12-30T12:43:32-06:00",
+ "updated": "Wed, Dec 30 · 1:42 PM",
+ "updated_iso": "2026-12-30T13:42:56-06:00",
  "brokers": {
   "dana": {
    "name": "Dana Mazor",
@@ -30,22 +30,6 @@
   }
  },
  "loads": [
-  {
-   "load": "126110",
-   "broker": "dana",
-   "date": "2026-12-30",
-   "when": "Wed 12/30",
-   "from": "North Bend, NE",
-   "to": "Kansas City, KS",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Salt",
-   "weight": "Call for weight",
-   "miles": 205,
-   "rate": 850,
-   "rpm": 4.15,
-   "notes": "205 miles",
-   "tag": "Today"
-  },
   {
    "load": "126111",
    "broker": "dana",
@@ -159,22 +143,6 @@
    "tag": "Today"
   },
   {
-   "load": "126182",
-   "broker": "cait",
-   "date": "2026-12-30",
-   "when": "Wed 12/30",
-   "from": "Liberty, TX",
-   "to": "Temple, TX",
-   "equip": "Flatbed / stepdeck",
-   "freight": "Pipe - needs stakes",
-   "weight": "Call for weight",
-   "miles": 192,
-   "rate": 1250,
-   "rpm": 6.51,
-   "notes": "192 miles",
-   "tag": "Today"
-  },
-  {
    "load": "126173",
    "broker": "dana",
    "date": "2026-12-31",
@@ -205,6 +173,22 @@
    "rpm": 9.72,
    "notes": "36 miles · same-day delivery",
    "tag": "Local"
+  },
+  {
+   "load": "126186",
+   "broker": "cait",
+   "date": "2026-12-31",
+   "when": "Thu 12/31",
+   "from": "Brookshire, TX",
+   "to": "Brookston, TX",
+   "equip": "Flatbed / stepdeck",
+   "freight": "Pipe - need stakes",
+   "weight": "Call for weight",
+   "miles": 308,
+   "rate": 1600,
+   "rpm": 5.19,
+   "notes": "308 miles",
+   "tag": "Flatbed"
   },
   {
    "load": "126045",
